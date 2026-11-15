@@ -114071,3 +114071,675 @@ rtt min/avg/max/mdev = 0.032/0.032/0.032/0.000 ms",,not_tested
 --- 10.0.0.8 ping statistics ---
 1 packets transmitted, 1 received, 0% packet loss, time 0ms
 rtt min/avg/max/mdev = 0.023/0.023/0.023/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h1,h2,10.0.0.1,10.0.0.2,0.191,0.0,0.0,True,1,1,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.191 ms
+
+--- 10.0.0.2 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.191/0.191/0.191/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h1,h3,10.0.0.1,10.0.0.3,0.056,0.0,0.0,True,1,1,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.056 ms
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.056/0.056/0.056/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h1,h4,10.0.0.1,10.0.0.4,0.109,0.0,0.0,True,1,1,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.109 ms
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.109/0.109/0.109/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h1,h5,10.0.0.1,10.0.0.5,0.056,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.056 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.056/0.056/0.056/0.000 ms",79.2548778249274,ok
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h1,h6,10.0.0.1,10.0.0.6,0.057,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.057 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.057/0.057/0.057/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h1,h7,10.0.0.1,10.0.0.7,0.051,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.051 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.051/0.051/0.051/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h1,h8,10.0.0.1,10.0.0.8,0.044,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.044 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.044/0.044/0.044/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h2,h3,10.0.0.2,10.0.0.3,0.038,0.0,0.0,True,1,1,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.038 ms
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.038/0.038/0.038/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h2,h4,10.0.0.2,10.0.0.4,0.039,0.0,0.0,True,1,1,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.039 ms
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.039/0.039/0.039/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h2,h5,10.0.0.2,10.0.0.5,0.151,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.151 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.151/0.151/0.151/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h2,h6,10.0.0.2,10.0.0.6,0.033,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.033 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.033/0.033/0.033/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h2,h7,10.0.0.2,10.0.0.7,0.038,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.038 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.038/0.038/0.038/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h2,h8,10.0.0.2,10.0.0.8,0.043,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.043 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.043/0.043/0.043/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h3,h4,10.0.0.3,10.0.0.4,0.028,0.0,0.0,True,1,1,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.028 ms
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.028/0.028/0.028/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h3,h5,10.0.0.3,10.0.0.5,0.062,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.062 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.062/0.062/0.062/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h3,h6,10.0.0.3,10.0.0.6,0.045,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.045 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.045/0.045/0.045/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h3,h7,10.0.0.3,10.0.0.7,0.048,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.048 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.048/0.048/0.048/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h3,h8,10.0.0.3,10.0.0.8,0.06,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.060 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.060/0.060/0.060/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h4,h5,10.0.0.4,10.0.0.5,0.034,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.034 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.034/0.034/0.034/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h4,h6,10.0.0.4,10.0.0.6,0.039,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.039 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.039/0.039/0.039/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h4,h7,10.0.0.4,10.0.0.7,0.032,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.032 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.032/0.032/0.032/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h4,h8,10.0.0.4,10.0.0.8,0.034,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.034 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.034/0.034/0.034/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h5,h6,10.0.0.5,10.0.0.6,0.042,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.042 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.042/0.042/0.042/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h5,h7,10.0.0.5,10.0.0.7,0.037,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.037 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.037/0.037/0.037/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h5,h8,10.0.0.5,10.0.0.8,0.047,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.047 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.047/0.047/0.047/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h6,h7,10.0.0.6,10.0.0.7,0.193,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.193 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.193/0.193/0.193/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h6,h8,10.0.0.6,10.0.0.8,0.046,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.046 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.046/0.046/0.046/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1014,2026-11-10T19:25:28.993810+00:00,h7,h8,10.0.0.7,10.0.0.8,0.025,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.025 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.025/0.025/0.025/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h1,h2,10.0.0.1,10.0.0.2,0.026,0.0,0.0,True,1,1,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.026 ms
+
+--- 10.0.0.2 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.026/0.026/0.026/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h1,h3,10.0.0.1,10.0.0.3,0.06,0.0,0.0,True,1,1,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.060 ms
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.060/0.060/0.060/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h1,h4,10.0.0.1,10.0.0.4,0.053,0.0,0.0,True,1,1,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.053 ms
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.053/0.053/0.053/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h1,h5,10.0.0.1,10.0.0.5,0.053,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.053 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.053/0.053/0.053/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h1,h6,10.0.0.1,10.0.0.6,0.092,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.092 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.092/0.092/0.092/0.000 ms",74.2929602356986,ok
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h1,h7,10.0.0.1,10.0.0.7,0.05,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.050 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.050/0.050/0.050/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h1,h8,10.0.0.1,10.0.0.8,0.035,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.035 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.035/0.035/0.035/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h2,h3,10.0.0.2,10.0.0.3,0.097,0.0,0.0,True,1,1,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.097 ms
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.097/0.097/0.097/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h2,h4,10.0.0.2,10.0.0.4,0.066,0.0,0.0,True,1,1,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.066 ms
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.066/0.066/0.066/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h2,h5,10.0.0.2,10.0.0.5,0.059,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.059 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.059/0.059/0.059/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h2,h6,10.0.0.2,10.0.0.6,0.057,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.057 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.057/0.057/0.057/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h2,h7,10.0.0.2,10.0.0.7,0.038,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.038 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.038/0.038/0.038/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h2,h8,10.0.0.2,10.0.0.8,0.032,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.032 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.032/0.032/0.032/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h3,h4,10.0.0.3,10.0.0.4,0.027,0.0,0.0,True,1,1,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.027 ms
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.027/0.027/0.027/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h3,h5,10.0.0.3,10.0.0.5,0.03,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.030 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.030/0.030/0.030/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h3,h6,10.0.0.3,10.0.0.6,0.039,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.039 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.039/0.039/0.039/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h3,h7,10.0.0.3,10.0.0.7,0.041,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.041 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.041/0.041/0.041/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h3,h8,10.0.0.3,10.0.0.8,0.049,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.049 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.049/0.049/0.049/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h4,h5,10.0.0.4,10.0.0.5,0.284,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.284 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.284/0.284/0.284/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h4,h6,10.0.0.4,10.0.0.6,0.221,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.221 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.221/0.221/0.221/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h4,h7,10.0.0.4,10.0.0.7,0.22,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.220 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.220/0.220/0.220/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h4,h8,10.0.0.4,10.0.0.8,0.061,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.061 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.061/0.061/0.061/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h5,h6,10.0.0.5,10.0.0.6,0.042,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.042 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.042/0.042/0.042/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h5,h7,10.0.0.5,10.0.0.7,0.05,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.050 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.050/0.050/0.050/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h5,h8,10.0.0.5,10.0.0.8,0.065,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.065 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.065/0.065/0.065/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h6,h7,10.0.0.6,10.0.0.7,0.054,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.054 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.054/0.054/0.054/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h6,h8,10.0.0.6,10.0.0.8,0.052,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.052 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.052/0.052/0.052/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1016,2026-11-10T19:25:39.118292+00:00,h7,h8,10.0.0.7,10.0.0.8,0.034,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.034 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.034/0.034/0.034/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h1,h2,10.0.0.1,10.0.0.2,0.027,0.0,0.0,True,1,1,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.027 ms
+
+--- 10.0.0.2 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.027/0.027/0.027/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h1,h3,10.0.0.1,10.0.0.3,0.043,0.0,0.0,True,1,1,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.043 ms
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.043/0.043/0.043/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h1,h4,10.0.0.1,10.0.0.4,0.064,0.0,0.0,True,1,1,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.064 ms
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.064/0.064/0.064/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h1,h5,10.0.0.1,10.0.0.5,0.079,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.079 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.079/0.079/0.079/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h1,h6,10.0.0.1,10.0.0.6,0.091,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.091 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.091/0.091/0.091/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h1,h7,10.0.0.1,10.0.0.7,0.044,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.044 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.044/0.044/0.044/0.000 ms",77.03826189004471,ok
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h1,h8,10.0.0.1,10.0.0.8,0.08,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.080 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.080/0.080/0.080/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h2,h3,10.0.0.2,10.0.0.3,0.047,0.0,0.0,True,1,1,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.047 ms
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.047/0.047/0.047/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h2,h4,10.0.0.2,10.0.0.4,0.083,0.0,0.0,True,1,1,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.083 ms
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.083/0.083/0.083/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h2,h5,10.0.0.2,10.0.0.5,0.057,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.057 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.057/0.057/0.057/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h2,h6,10.0.0.2,10.0.0.6,0.033,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.033 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.033/0.033/0.033/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h2,h7,10.0.0.2,10.0.0.7,0.033,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.033 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.033/0.033/0.033/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h2,h8,10.0.0.2,10.0.0.8,0.06,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.060 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.060/0.060/0.060/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h3,h4,10.0.0.3,10.0.0.4,0.084,0.0,0.0,True,1,1,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.084 ms
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.084/0.084/0.084/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h3,h5,10.0.0.3,10.0.0.5,0.056,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.056 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.056/0.056/0.056/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h3,h6,10.0.0.3,10.0.0.6,0.037,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.037 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.037/0.037/0.037/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h3,h7,10.0.0.3,10.0.0.7,0.045,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.045 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.045/0.045/0.045/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h3,h8,10.0.0.3,10.0.0.8,0.038,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.038 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.038/0.038/0.038/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h4,h5,10.0.0.4,10.0.0.5,0.037,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.037 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.037/0.037/0.037/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h4,h6,10.0.0.4,10.0.0.6,0.054,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.054 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.054/0.054/0.054/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h4,h7,10.0.0.4,10.0.0.7,0.036,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.036 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.036/0.036/0.036/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h4,h8,10.0.0.4,10.0.0.8,0.038,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.038 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.038/0.038/0.038/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h5,h6,10.0.0.5,10.0.0.6,0.023,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.023 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.023/0.023/0.023/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h5,h7,10.0.0.5,10.0.0.7,0.045,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.045 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.045/0.045/0.045/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h5,h8,10.0.0.5,10.0.0.8,0.035,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.035 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.035/0.035/0.035/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h6,h7,10.0.0.6,10.0.0.7,0.036,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.036 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.036/0.036/0.036/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h6,h8,10.0.0.6,10.0.0.8,0.05,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.050 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.050/0.050/0.050/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1018,2026-11-10T19:25:49.113658+00:00,h7,h8,10.0.0.7,10.0.0.8,0.479,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.479 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.479/0.479/0.479/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h1,h2,10.0.0.1,10.0.0.2,0.902,0.0,0.0,True,1,1,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.902 ms
+
+--- 10.0.0.2 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.902/0.902/0.902/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h1,h3,10.0.0.1,10.0.0.3,0.466,0.0,0.0,True,1,1,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.466 ms
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.466/0.466/0.466/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h1,h4,10.0.0.1,10.0.0.4,0.196,0.0,0.0,True,1,1,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.196 ms
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.196/0.196/0.196/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h1,h5,10.0.0.1,10.0.0.5,0.254,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.254 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.254/0.254/0.254/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h1,h6,10.0.0.1,10.0.0.6,0.175,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.175 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.175/0.175/0.175/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h1,h7,10.0.0.1,10.0.0.7,0.053,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.053 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.053/0.053/0.053/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h1,h8,10.0.0.1,10.0.0.8,0.155,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.155 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.155/0.155/0.155/0.000 ms",70.07957855837084,ok
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h2,h3,10.0.0.2,10.0.0.3,0.364,0.0,0.0,True,1,1,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.364 ms
+
+--- 10.0.0.3 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.364/0.364/0.364/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h2,h4,10.0.0.2,10.0.0.4,0.14,0.0,0.0,True,1,1,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.140 ms
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.140/0.140/0.140/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h2,h5,10.0.0.2,10.0.0.5,0.135,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.135 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.135/0.135/0.135/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h2,h6,10.0.0.2,10.0.0.6,0.185,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.185 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.185/0.185/0.185/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h2,h7,10.0.0.2,10.0.0.7,0.2,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.200 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.200/0.200/0.200/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h2,h8,10.0.0.2,10.0.0.8,0.185,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.185 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.185/0.185/0.185/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h3,h4,10.0.0.3,10.0.0.4,0.028,0.0,0.0,True,1,1,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.028 ms
+
+--- 10.0.0.4 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.028/0.028/0.028/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h3,h5,10.0.0.3,10.0.0.5,0.031,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.031 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.031/0.031/0.031/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h3,h6,10.0.0.3,10.0.0.6,0.068,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.068 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.068/0.068/0.068/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h3,h7,10.0.0.3,10.0.0.7,0.049,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.049 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.049/0.049/0.049/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h3,h8,10.0.0.3,10.0.0.8,0.16,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.160 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.160/0.160/0.160/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h4,h5,10.0.0.4,10.0.0.5,0.067,0.0,0.0,True,1,1,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.067 ms
+
+--- 10.0.0.5 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.067/0.067/0.067/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h4,h6,10.0.0.4,10.0.0.6,0.037,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.037 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.037/0.037/0.037/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h4,h7,10.0.0.4,10.0.0.7,0.042,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.042 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.042/0.042/0.042/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h4,h8,10.0.0.4,10.0.0.8,0.03,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.030 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.030/0.030/0.030/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h5,h6,10.0.0.5,10.0.0.6,0.026,0.0,0.0,True,1,1,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.026 ms
+
+--- 10.0.0.6 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.026/0.026/0.026/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h5,h7,10.0.0.5,10.0.0.7,0.043,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.043 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.043/0.043/0.043/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h5,h8,10.0.0.5,10.0.0.8,0.055,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.055 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.055/0.055/0.055/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h6,h7,10.0.0.6,10.0.0.7,0.033,0.0,0.0,True,1,1,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.033 ms
+
+--- 10.0.0.7 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.033/0.033/0.033/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h6,h8,10.0.0.6,10.0.0.8,0.037,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.037 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.037/0.037/0.037/0.000 ms",,not_tested
+719ad144d5024fb3a6eb5e73e0885c45,1020,2026-11-10T19:25:59.147571+00:00,h7,h8,10.0.0.7,10.0.0.8,0.022,0.0,0.0,True,1,1,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.022 ms
+
+--- 10.0.0.8 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.022/0.022/0.022/0.000 ms",,not_tested
