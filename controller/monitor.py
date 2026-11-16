@@ -54,10 +54,13 @@ This is important because an idle redundant link may still need
 to remain active for resilience.
 """
 
+import csv
 import time
 import json
 import os
+import subprocess
 import uuid
+from pathlib import Path
 
 from os_ken.base import app_manager
 from os_ken.controller import ofp_event
@@ -74,6 +77,13 @@ from os_ken.topology.api import get_switch, get_link
 from algorithm.component_energy_model import ComponentEnergyModel
 from algorithm.active_port_metrics import record_active_port_metrics
 from algorithm.measurement_utils import elapsed_sample_interval
+from algorithm.optimizer import (
+    ACTIVE,
+    SLEEP,
+    HierarchicalEnergyOptimizer,
+    build_default_host_attachments,
+    compute_active_forwarding_table,
+)
 
 from algorithm.traffic_utilisation import (
     record_link_utilisation,
@@ -81,7 +91,12 @@ from algorithm.traffic_utilisation import (
     generate_utilisation_graph
 )
 
-from config import FAT_TREE_K, get_link_capacity
+from config import (
+    ENABLE_EDGE_SWITCH_SLEEP,
+    ENABLE_OPTIMIZER,
+    FAT_TREE_K,
+    get_link_capacity,
+)
 from topology.fattree_spec import build_fat_tree_spec
 from topology.port_map import MININET_PORT_MAP_PATH
 
@@ -169,11 +184,23 @@ class TopologyMonitor(app_manager.OSKenApp):
         self.cycle_number = 0
         self.current_link_rates = {}
         self.session_id = uuid.uuid4().hex
+        self.spec = build_fat_tree_spec(FAT_TREE_K)
         self.component_energy_model = ComponentEnergyModel()
+        self.optimizer = HierarchicalEnergyOptimizer(
+            self.spec,
+            enable_edge_switch_sleep=ENABLE_EDGE_SWITCH_SLEEP,
+        )
         self.port_to_link = {}
         self.port_map_source = "osken_lldp"
         self.physical_inter_switch_links = []
         self.lldp_discovered_link_names = set()
+        self.stp_enabled = False
+        self.port_hw_addr = {}
+        self.failed_switches = set()
+        self.failed_links = set()
+        self.current_migrated_hosts = set()
+        self.last_optimizer_plan = {}
+        self.initial_routes_installed = False
         # Energy is integrated over the actual start-to-start interval between
         # state samples. The first sample uses the configured nominal cadence.
         self.previous_cycle_start_monotonic = None
@@ -219,6 +246,8 @@ class TopologyMonitor(app_manager.OSKenApp):
                 )
 
             self.datapaths[datapath.id] = datapath
+            self.failed_switches.discard(f"s{datapath.id}")
+            self._request_port_desc(datapath)
 
         # ----------------------------------------------------------
         # SWITCH DISCONNECTED
@@ -235,6 +264,31 @@ class TopologyMonitor(app_manager.OSKenApp):
                 )
 
                 del self.datapaths[datapath.id]
+                self.failed_switches.add(f"s{datapath.id}")
+                if not self.datapaths:
+                    self.current_migrated_hosts.clear()
+                    self.initial_routes_installed = False
+                    self.cycle_number = 0
+                    self.previous_port_stats.clear()
+                    self.failed_switches.clear()
+                    self.failed_links.clear()
+                    self.previous_cycle_start_monotonic = None
+                    self.session_id = f"session_{int(time.time())}_{os.getpid()}"
+
+    def _request_port_desc(self, datapath):
+        parser = datapath.ofproto_parser
+        req = parser.OFPPortDescStatsRequest(datapath, 0)
+        datapath.send_msg(req)
+
+    @set_ev_cls(
+        ofp_event.EventOFPPortDescStatsReply,
+        MAIN_DISPATCHER,
+    )
+    def _port_desc_stats_reply_handler(self, ev):
+        dpid = int(ev.msg.datapath.id)
+        for port in ev.msg.body:
+            if port.port_no <= 0xffffff00:
+                self.port_hw_addr[(dpid, int(port.port_no))] = port.hw_addr
 
     # ================================================================
     # TOPOLOGY DISCOVERY
@@ -308,7 +362,42 @@ class TopologyMonitor(app_manager.OSKenApp):
         self.port_to_link = mapping
         self.physical_inter_switch_links = sorted(physical_links)
         self.port_map_source = "mininet_net_links"
+        self.stp_enabled = bool(payload.get("stp_enabled", False))
+        if not self.initial_routes_installed and not self.stp_enabled:
+            self._install_initial_full_active_routes()
+        elif self.stp_enabled:
+            l2_app = app_manager.lookup_service_brick("L2Switch")
+            if l2_app is not None:
+                l2_app.stp_enabled = True
+                l2_app.switch_host_ports.clear()
         return True
+
+    def _install_initial_full_active_routes(self):
+        """Proactively install full-active shortest-path routes as soon as the port map loads."""
+        l2_app = app_manager.lookup_service_brick("L2Switch")
+        if l2_app is None or not self.port_to_link:
+            return
+        attachments = build_default_host_attachments(self.spec)
+        all_links = {
+            f"{min(a, b, key=lambda x: int(x[1:]))}-{max(a, b, key=lambda x: int(x[1:]))}"
+            for a, b in self.spec.inter_switch_links
+        }
+        routing = compute_active_forwarding_table(
+            self.spec,
+            self.port_to_link,
+            self.spec.switches,
+            all_links,
+            attachments,
+        )
+        if routing["all_hosts_reachable"]:
+            l2_app.apply_forwarding_table(
+                routing["switch_host_ports"],
+                host_attachments=attachments,
+                sleeping_switches=(),
+                sleeping_ports={},
+                stp_enabled=self.stp_enabled,
+            )
+            self.initial_routes_installed = True
 
     def _refresh_topology_mapping(self):
         """Prefer Mininet's physical inventory; retain LLDP as a separate view."""
@@ -514,6 +603,17 @@ class TopologyMonitor(app_manager.OSKenApp):
                 )
 
                 continue
+
+            # If switches are actively connecting on topology startup, wait briefly
+            # so Cycle 1 captures all 20 Fat-Tree switches together.
+            if self.cycle_number == 0 and len(datapaths) < len(self.spec.switches):
+                wait_deadline = time.monotonic() + 4.0
+                while (
+                    len(self.datapaths) < len(self.spec.switches)
+                    and time.monotonic() < wait_deadline
+                ):
+                    hub.sleep(0.2)
+                datapaths = list(self.datapaths.values())
 
             # ------------------------------------------------------
             # Start a new monitoring cycle.
@@ -1102,6 +1202,28 @@ class TopologyMonitor(app_manager.OSKenApp):
     # FINALIZE MONITORING CYCLE
     # ================================================================
 
+    def _atomic_write_json(self, target_path: str, payload: dict) -> None:
+        """Write JSON atomically with world-writable permissions in /tmp."""
+        temporary_path = f"{target_path}.{os.getpid()}.tmp"
+        with open(temporary_path, "w", encoding="utf-8") as handle:
+            json.dump(payload, handle)
+        try:
+            os.chmod(temporary_path, 0o666)
+        except OSError:
+            pass
+        try:
+            os.replace(temporary_path, target_path)
+        except PermissionError:
+            try:
+                os.unlink(target_path)
+                os.replace(temporary_path, target_path)
+            except OSError as exc:
+                self.logger.warning("Could not replace %s: %s", target_path, exc)
+                try:
+                    os.unlink(temporary_path)
+                except OSError:
+                    pass
+
     def _publish_qos_request(self, cycle):
         """Signal Mininet to begin active probes during this QoS phase."""
         request = {
@@ -1112,10 +1234,7 @@ class TopologyMonitor(app_manager.OSKenApp):
             "timestamp_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
             "interval_seconds": POLL_INTERVAL_SECONDS,
         }
-        temporary_path = f"{QOS_REQUEST_PATH}.{os.getpid()}.tmp"
-        with open(temporary_path, "w", encoding="utf-8") as handle:
-            json.dump(request, handle)
-        os.replace(temporary_path, QOS_REQUEST_PATH)
+        self._atomic_write_json(QOS_REQUEST_PATH, request)
         self.logger.info(
             "Published QoS phase request: cycle=%d path=%s",
             cycle["cycle"], QOS_REQUEST_PATH,
@@ -1218,15 +1337,217 @@ class TopologyMonitor(app_manager.OSKenApp):
             "network_active_ports": sum(cycle["active_ports"].values()),
             "link_metrics": link_metrics,
             "energy": cycle.get("energy_result", {}),
+            "optimizer": cycle.get("optimizer_summary", {}),
         }
-        temporary_path = f"{CYCLE_SNAPSHOT_PATH}.{os.getpid()}.tmp"
-        with open(temporary_path, "w", encoding="utf-8") as handle:
-            json.dump(snapshot, handle)
-        os.replace(temporary_path, CYCLE_SNAPSHOT_PATH)
+        self._atomic_write_json(CYCLE_SNAPSHOT_PATH, snapshot)
         self.logger.info(
             "Published cycle snapshot: cycle=%d phase=%s path=%s",
             cycle["cycle"], cycle["phase"], CYCLE_SNAPSHOT_PATH,
         )
+
+    def _read_latest_qos_metrics(self):
+        """Read the latest QoS batch summary row for the active session, if any."""
+        data_dir = Path(__file__).resolve().parents[1] / "data"
+        candidates = sorted(
+            data_dir.glob("qos_cycle_summary*.csv"),
+            key=lambda p: p.stat().st_mtime if p.exists() else 0.0,
+            reverse=True,
+        )
+        for path in candidates:
+            try:
+                with path.open("r", newline="", encoding="utf-8") as handle:
+                    rows = list(csv.DictReader(handle))
+                if not rows:
+                    continue
+                session_rows = [r for r in rows if r.get("session_id") == self.session_id]
+                if session_rows:
+                    return session_rows[-1]
+            except (OSError, csv.Error):
+                continue
+        return None
+
+    def _set_link_openflow_port_state(self, link_name: str, sleep: bool) -> None:
+        """Send OpenFlow 1.3 OFPPortMod (OFPPC_NO_FWD) to both endpoints of an inter-switch link."""
+        for (dpid, port_no), logical_link in self.port_to_link.items():
+            if self._link_name(logical_link) != link_name:
+                continue
+            datapath = self.datapaths.get(dpid)
+            hw_addr = self.port_hw_addr.get((dpid, port_no))
+            if datapath is None or not hw_addr:
+                continue
+            ofproto = datapath.ofproto
+            parser = datapath.ofproto_parser
+            config = ofproto.OFPPC_NO_FWD if sleep else 0
+            mask = ofproto.OFPPC_NO_FWD
+            mod = parser.OFPPortMod(
+                datapath=datapath,
+                port_no=int(port_no),
+                hw_addr=hw_addr,
+                config=config,
+                mask=mask,
+                advertise=0,
+            )
+            datapath.send_msg(mod)
+
+    def _migrate_host_port(self, host_info: dict, to_primary_edge: bool) -> bool:
+        """Atomically move an edge host's OVS switch-side veth port within its pod."""
+        ovs_intf = str(host_info["ovs_intf"])
+        home_sw = str(host_info["home_switch"])
+        primary_sw = str(host_info["primary_pod_edge"])
+        if home_sw == primary_sw:
+            return True
+
+        src_sw = home_sw if to_primary_edge else primary_sw
+        dst_sw = primary_sw if to_primary_edge else home_sw
+        src_dpid = int(src_sw[1:])
+        dst_dpid = int(dst_sw[1:])
+        src_port = int(host_info["home_port"] if to_primary_edge else host_info["migrated_port"])
+        target_port = int(host_info["migrated_port"] if to_primary_edge else host_info["home_port"])
+
+        cmd = [
+            "ovs-vsctl",
+            "--", "--if-exists", "del-port", src_sw, ovs_intf,
+            "--", "--may-exist", "add-port", dst_sw, ovs_intf,
+            "--", "set", "Interface", ovs_intf, f"ofport_request={target_port}",
+        ]
+        try:
+            subprocess.run(
+                cmd,
+                check=True,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.PIPE,
+                text=True,
+                timeout=3.0,
+            )
+            if (src_dpid, src_port) in self.previous_port_stats:
+                self.previous_port_stats[(dst_dpid, target_port)] = dict(
+                    self.previous_port_stats.pop((src_dpid, src_port))
+                )
+            self.logger.info(
+                "HOST PORT MIGRATION | host=%s intf=%s %s -> %s (ofport=%d)",
+                host_info["host"], ovs_intf, src_sw, dst_sw, target_port,
+            )
+            return True
+        except Exception as exc:
+            self.logger.warning(
+                "Failed to migrate host %s interface %s (%s -> %s): %s",
+                host_info["host"], ovs_intf, src_sw, dst_sw, exc,
+            )
+            return False
+
+    def _run_and_actuate_optimizer(self, cycle: dict) -> dict:
+        """Compute and execute the hierarchical sleep/wake and routing plan."""
+        if not ENABLE_OPTIMIZER or self.stp_enabled or not self.port_to_link:
+            return {
+                "enabled": bool(ENABLE_OPTIMIZER and not self.stp_enabled),
+                "status": "stp_bypass" if self.stp_enabled else "disabled",
+            }
+
+        link_traffic_mbps = {}
+        link_utilization_percent = {}
+        for link_name, rates in self.current_link_rates.items():
+            if not rates:
+                continue
+            rate_mbps = max(rates)
+            src, dst = link_name.split("-", 1)
+            cap = get_link_capacity(src, dst) or 1000
+            link_traffic_mbps[link_name] = rate_mbps
+            link_utilization_percent[link_name] = (rate_mbps / cap) * 100.0
+
+        qos_metrics = self._read_latest_qos_metrics()
+        current_states = self.component_energy_model.get_component_states()
+
+        plan = self.optimizer.compute_plan(
+            cycle=int(cycle["cycle"]),
+            port_to_link=self.port_to_link,
+            link_traffic_mbps=link_traffic_mbps,
+            link_utilization_percent=link_utilization_percent,
+            switch_port_rates_mbps=cycle.get("traffic_rates", {}),
+            current_switch_states=current_states["switches"],
+            current_link_states=current_states["links"],
+            qos_metrics=qos_metrics,
+            failed_switches=self.failed_switches,
+            failed_links=self.failed_links,
+        )
+
+        self.current_migrated_hosts = set(plan["migrated_hosts"])
+        physical_sleeping_links = set(plan.get("physical_sleeping_links", plan["sleeping_links"]))
+        physical_active_links = set(plan.get("physical_active_links", plan["active_links"]))
+        physical_sleeping_switches = plan.get("physical_sleeping_switches", plan["sleeping_switches"])
+        physical_routing = plan.get("physical_routing", plan["routing"])
+        physical_attachments = build_default_host_attachments(self.spec)
+
+        # 1. Wake up physical active links first (Make-Before-Break)
+        for link_name in sorted(physical_active_links):
+            if current_states["links"].get(link_name) != "ACTIVE":
+                self._set_link_openflow_port_state(link_name, sleep=False)
+
+        # 2. Update OpenFlow shortest-path / ECMP forwarding tables on active switches
+        sleeping_ports: dict[int, set[int]] = {}
+        for (dpid, port_no), logical_link in self.port_to_link.items():
+            if self._link_name(logical_link) in physical_sleeping_links:
+                sleeping_ports.setdefault(dpid, set()).add(port_no)
+
+        l2_app = app_manager.lookup_service_brick("L2Switch")
+        flow_updates = 0
+        if l2_app is not None:
+            flow_updates = l2_app.apply_forwarding_table(
+                physical_routing["switch_host_ports"],
+                host_attachments=physical_attachments,
+                sleeping_switches=physical_sleeping_switches,
+                sleeping_ports=sleeping_ports,
+                stp_enabled=self.stp_enabled,
+            )
+
+        # 3. Disable forwarding on sleeping inter-switch links via OFPPortMod
+        for link_name in sorted(physical_sleeping_links):
+            self._set_link_openflow_port_state(link_name, sleep=True)
+
+        # 4. Sync operational states into ComponentEnergyModel
+        for sw_name, state in plan["switch_states"].items():
+            self.component_energy_model.set_switch_state(sw_name, state)
+        for link_name, state in plan["link_states"].items():
+            self.component_energy_model.set_link_state(link_name, state)
+
+        summary = {
+            "enabled": True,
+            "status": plan["status"],
+            "reason": plan["reason"],
+            "active_switches": plan["active_switches"],
+            "sleeping_switches": plan["sleeping_switches"],
+            "active_links_count": len(plan["active_links"]),
+            "sleeping_links_count": len(plan["sleeping_links"]),
+            "woken_switches": plan["woken_switches"],
+            "slept_switches": plan["slept_switches"],
+            "woken_links": plan["woken_links"],
+            "slept_links": plan["slept_links"],
+            "migrated_hosts": plan["migrated_hosts"],
+            "flow_updates_installed": flow_updates,
+            "max_pod_demand_mbps": plan["max_pod_demand_mbps"],
+            "max_link_utilization_percent": plan["max_link_utilization_percent"],
+            "connectivity_ok": plan["connectivity_ok"],
+            "resilience_ok": plan["resilience_ok"],
+            "qos_ok": plan["qos_ok"],
+            "security_ok": plan["security_ok"],
+            "security_policy_id": plan["security_evaluation"].get("policy_id"),
+        }
+        self.last_optimizer_plan = summary
+        self.logger.info(
+            "OPTIMIZER | status=%s | switches=%d active/%d sleep | links=%d active/%d sleep | "
+            "migrated_hosts=%d | flow_updates=%d | max_pod_demand=%.2f Mbps | "
+            "qos_ok=%s | security_ok=%s",
+            summary["status"],
+            len(plan["active_switches"]),
+            len(plan["sleeping_switches"]),
+            len(plan["active_links"]),
+            len(plan["sleeping_links"]),
+            len(plan["migrated_hosts"]),
+            flow_updates,
+            plan["max_pod_demand_mbps"],
+            plan["qos_ok"],
+            plan["security_ok"],
+        )
+        return summary
 
     def _finalize_cycle(self):
 
@@ -1330,6 +1651,7 @@ class TopologyMonitor(app_manager.OSKenApp):
             for link in topology_links
         ]
         self.component_energy_model.sync_topology(switch_names, link_names)
+        cycle["optimizer_summary"] = self._run_and_actuate_optimizer(cycle)
         energy_interval_seconds = elapsed_sample_interval(
             self.previous_cycle_start_monotonic,
             cycle["start_monotonic"],
@@ -1373,12 +1695,15 @@ class TopologyMonitor(app_manager.OSKenApp):
             energy_interval_seconds
         )
 
-        generate_utilisation_graph()
-
-        self.logger.info(
-            "Traffic utilisation graph updated in "
-            "./graphs/monitoring/traffic_utilisation.png"
-        )
+        # Render the 32-link Matplotlib PNG on Cycle 1 and during idle/cooldown
+        # cycles so synchronous figure rendering never contends with active
+        # high-rate iperf3 datapath flows.
+        if cycle["cycle"] == 1 or (network_active_ports == 0 and cycle["cycle"] % 2 == 0):
+            generate_utilisation_graph()
+            self.logger.info(
+                "Traffic utilisation graph updated in "
+                "./graphs/monitoring/traffic_utilisation.png"
+            )
 
 
         # Component energy is recorded in data/component_energy.csv.

@@ -1,0 +1,56 @@
+{
+  "run_id": "20261116_020034_1a97e7cb",
+  "created_utc": "2026-11-15T20:30:34Z",
+  "description": "Automated Mininet offered-load demonstration; not a physical power measurement.",
+  "topology_pairs": [
+    {
+      "source": "h1",
+      "destination": "h5"
+    },
+    {
+      "source": "h7",
+      "destination": "h11"
+    },
+    {
+      "source": "h9",
+      "destination": "h13"
+    },
+    {
+      "source": "h15",
+      "destination": "h3"
+    }
+  ],
+  "profiles": [
+    {
+      "name": "low",
+      "target_mbps_per_flow": 10,
+      "target_aggregate_mbps": 40
+    },
+    {
+      "name": "medium",
+      "target_mbps_per_flow": 25,
+      "target_aggregate_mbps": 100
+    },
+    {
+      "name": "high",
+      "target_mbps_per_flow": 60,
+      "target_aggregate_mbps": 240
+    }
+  ],
+  "baseline_seconds": 6,
+  "profile_seconds": 12,
+  "cooldown_seconds": 12,
+  "iperf_ports": {
+    "h5": 54214,
+    "h11": 54215,
+    "h13": 54216,
+    "h3": 54217
+  },
+  "controller_snapshot_at_start": {},
+  "controller_snapshot_path": "/tmp/sdn_energy_cycle.json",
+  "phase_file": "/home/aniket-nandy/sdn-energy-project/data/traffic_demo/run_20261116_020034_1a97e7cb/traffic_demo_phases.csv",
+  "summary_file": "/home/aniket-nandy/sdn-energy-project/data/traffic_demo/run_20261116_020034_1a97e7cb/traffic_demo_summary.csv",
+  "note": "Target rates are offered UDP rates, not guaranteed delivered throughput. The application controller/QoS monitor runs independently. Join phases to its CSVs using timestamps/session_id. Workload and monitor traffic are not yet classified separately.",
+  "completed_utc": "2026-11-15T20:31:29Z",
+  "status": "completed"
+}

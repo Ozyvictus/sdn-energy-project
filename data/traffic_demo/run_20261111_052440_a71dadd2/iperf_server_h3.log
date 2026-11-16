@@ -1,0 +1,97 @@
+-----------------------------------------------------------
+Server listening on 54835 (test #1)
+-----------------------------------------------------------
+Accepted connection from 10.0.0.15, port 49240
+[  7] local 10.0.0.3 port 54835 connected to 10.0.0.15 port 54090
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  7]   0.00-1.58   sec  1.08 MBytes  5.76 Mbits/sec  0.483 ms  0/784 (0%)  
+[  7]   1.58-2.00   sec   687 KBytes  13.3 Mbits/sec  0.766 ms  0/486 (0%)  
+[  7]   2.00-3.54   sec  1.16 MBytes  6.31 Mbits/sec  16.542 ms  361/1201 (30%)  
+[  7]   3.54-4.55   sec   293 KBytes  2.38 Mbits/sec  1.153 ms  0/207 (0%)  
+[  7]   4.55-5.00   sec   699 KBytes  12.6 Mbits/sec  0.141 ms  0/494 (0%)  
+[  7]   5.00-6.01   sec  1.62 MBytes  13.5 Mbits/sec  0.174 ms  347/1517 (23%)  
+[  7]   6.01-7.00   sec   318 KBytes  2.62 Mbits/sec  0.615 ms  0/225 (0%)  
+[  7]   7.00-8.00   sec   161 KBytes  1.32 Mbits/sec  3.346 ms  0/114 (0%)  
+[  7]   8.00-9.55   sec  1.18 MBytes  6.36 Mbits/sec  21.919 ms  0/852 (0%)  
+[  7]   9.55-10.00  sec   468 KBytes  8.54 Mbits/sec  0.515 ms  0/331 (0%)  
+[  7]  10.00-11.00  sec   379 KBytes  3.10 Mbits/sec  0.253 ms  39/307 (13%)  
+[  7]  11.00-12.00  sec  1.50 MBytes  12.5 Mbits/sec  0.664 ms  122/1205 (10%)  
+[  7]  12.00-13.08  sec   812 KBytes  6.13 Mbits/sec  0.311 ms  0/574 (0%)  
+[  7]  13.08-14.60  sec  1.44 MBytes  7.96 Mbits/sec  1.404 ms  28/1070 (2.6%)  
+[  7]  14.60-15.56  sec   747 KBytes  6.41 Mbits/sec  0.288 ms  0/528 (0%)  
+[  7]  15.56-16.00  sec   113 KBytes  2.08 Mbits/sec  0.476 ms  0/80 (0%)  
+[  7]  16.00-17.00  sec  1.23 MBytes  10.4 Mbits/sec  0.303 ms  37/931 (4%)  
+[  7]  17.00-18.00  sec   634 KBytes  5.19 Mbits/sec  0.276 ms  3/451 (0.67%)  
+[  7]  18.00-19.17  sec  1.19 MBytes  8.50 Mbits/sec  1.882 ms  0/860 (0%)  
+[  7]  19.17-20.32  sec   667 KBytes  4.75 Mbits/sec  0.830 ms  0/472 (0%)  
+[  7]  20.32-20.55  sec  76.4 KBytes  2.77 Mbits/sec  5.922 ms  0/54 (0%)  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[SUM]  0.0-20.5 sec  23 datagrams received out-of-order
+[  7]   0.00-20.55  sec  16.3 MBytes  6.66 Mbits/sec  5.922 ms  937/12743 (7.4%)  receiver
+-----------------------------------------------------------
+Server listening on 54835 (test #2)
+-----------------------------------------------------------
+Accepted connection from 10.0.0.15, port 40856
+[  7] local 10.0.0.3 port 54835 connected to 10.0.0.15 port 53213
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  7]   0.00-1.00   sec   216 KBytes  1.77 Mbits/sec  6.509 ms  0/153 (0%)  
+[  7]   1.00-2.00   sec   468 KBytes  3.83 Mbits/sec  1.260 ms  163/494 (33%)  
+[  7]   2.00-3.00   sec   509 KBytes  4.16 Mbits/sec  0.081 ms  3/363 (0.83%)  
+[  7]   3.00-4.00   sec  2.26 MBytes  19.0 Mbits/sec  0.264 ms  0/1633 (0%)  
+[  7]   4.00-5.00   sec   266 KBytes  2.18 Mbits/sec  0.141 ms  0/188 (0%)  
+[  7]   5.00-6.00   sec   437 KBytes  3.58 Mbits/sec  0.604 ms  139/448 (31%)  
+[  7]   6.00-7.00   sec   499 KBytes  4.09 Mbits/sec  0.127 ms  0/353 (0%)  
+[  7]   7.00-8.00   sec   567 KBytes  4.65 Mbits/sec  0.059 ms  0/401 (0%)  
+[  7]   8.00-9.85   sec   700 KBytes  3.11 Mbits/sec  0.175 ms  5/500 (1%)  
+[  7]   9.85-10.01  sec   841 KBytes  42.4 Mbits/sec  0.869 ms  0/595 (0%)  
+[  7]  10.01-11.00  sec  1.08 MBytes  9.16 Mbits/sec  0.441 ms  0/784 (0%)  
+[  7]  11.00-12.79  sec   607 KBytes  2.78 Mbits/sec  11.216 ms  16/445 (3.6%)  
+[  7]  12.79-13.00  sec   922 KBytes  35.2 Mbits/sec  0.458 ms  0/652 (0%)  
+[  7]  13.00-14.01  sec  2.38 MBytes  19.9 Mbits/sec  0.279 ms  0/1722 (0%)  
+[  7]  14.01-15.02  sec  1.02 MBytes  8.44 Mbits/sec  0.260 ms  0/739 (0%)  
+[  7]  15.02-16.00  sec  1.87 MBytes  16.0 Mbits/sec  0.131 ms  0/1356 (0%)  
+[  7]  16.00-17.00  sec  2.05 MBytes  17.2 Mbits/sec  0.206 ms  0/1484 (0%)  
+[  7]  17.00-18.00  sec   383 KBytes  3.14 Mbits/sec  0.044 ms  0/271 (0%)  
+[  7]  18.00-19.00  sec   184 KBytes  1.51 Mbits/sec  1.146 ms  0/130 (0%)  
+[  7]  19.00-20.00  sec   667 KBytes  5.47 Mbits/sec  0.241 ms  39/511 (7.6%)  
+[  7]  20.00-20.01  sec  52.3 KBytes  62.2 Mbits/sec  0.064 ms  0/37 (0%)  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[SUM]  0.0-20.0 sec  38 datagrams received out-of-order
+[  7]   0.00-20.01  sec  17.8 MBytes  7.47 Mbits/sec  0.064 ms  365/13259 (2.8%)  receiver
+-----------------------------------------------------------
+Server listening on 54835 (test #3)
+-----------------------------------------------------------
+Accepted connection from 10.0.0.15, port 46462
+[  7] local 10.0.0.3 port 54835 connected to 10.0.0.15 port 33156
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  7]   0.00-1.00   sec   974 KBytes  7.98 Mbits/sec  0.383 ms  0/689 (0%)  
+[  7]   1.00-2.00   sec  1.83 MBytes  15.4 Mbits/sec  0.399 ms  3/1329 (0.23%)  
+[  7]   2.00-3.54   sec  1.70 MBytes  9.22 Mbits/sec  0.454 ms  0/1228 (0%)  
+[  7]   3.54-4.00   sec  0.00 Bytes  0.00 bits/sec  0.454 ms  0/0 (0%)  
+[  7]   4.00-5.00   sec   617 KBytes  5.05 Mbits/sec  0.813 ms  37/473 (7.8%)  
+[  7]   5.00-6.00   sec  2.98 MBytes  25.0 Mbits/sec  0.095 ms  21/2178 (0.96%)  
+[  7]   6.00-7.00   sec   339 KBytes  2.78 Mbits/sec  0.923 ms  0/240 (0%)  
+[  7]   7.00-8.00   sec  1.30 MBytes  10.9 Mbits/sec  0.250 ms  0/940 (0%)  
+[  7]   8.00-9.64   sec   570 KBytes  2.85 Mbits/sec  0.251 ms  19/422 (4.5%)  
+[  7]   9.64-10.01  sec   926 KBytes  20.5 Mbits/sec  6.826 ms  134/789 (17%)  
+[  7]  10.01-11.05  sec  2.64 MBytes  21.2 Mbits/sec  1.628 ms  0/1912 (0%)  
+[  7]  11.05-12.00  sec  1.77 MBytes  15.7 Mbits/sec  0.153 ms  8/1290 (0.62%)  
+[  7]  12.00-13.00  sec  2.03 MBytes  17.0 Mbits/sec  0.287 ms  0/1467 (0%)  
+[  7]  13.00-14.00  sec  1.02 MBytes  8.57 Mbits/sec  0.529 ms  0/740 (0%)  
+[  7]  14.00-15.00  sec   338 KBytes  2.77 Mbits/sec  0.609 ms  0/239 (0%)  
+[  7]  15.00-16.00  sec  1.74 MBytes  14.6 Mbits/sec  0.326 ms  45/1304 (3.5%)  
+[  7]  16.00-17.00  sec  2.91 MBytes  24.4 Mbits/sec  3.488 ms  87/2194 (4%)  
+[  7]  17.00-18.00  sec  2.29 MBytes  19.2 Mbits/sec  0.309 ms  0/1660 (0%)  
+[  7]  18.00-19.00  sec  1.12 MBytes  9.37 Mbits/sec  0.628 ms  118/927 (13%)  
+[  7]  19.00-20.00  sec  1.98 MBytes  16.6 Mbits/sec  1.340 ms  8/1445 (0.55%)  
+[  7]  20.00-20.02  sec  69.3 KBytes  29.7 Mbits/sec  0.407 ms  0/49 (0%)  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[SUM]  0.0-20.0 sec  47 datagrams received out-of-order
+[  7]   0.00-20.02  sec  29.0 MBytes  12.2 Mbits/sec  0.407 ms  480/21515 (2.2%)  receiver
+iperf3: interrupt - the server has terminated
+-----------------------------------------------------------
+Server listening on 54835 (test #4)
+-----------------------------------------------------------

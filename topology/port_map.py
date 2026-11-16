@@ -129,6 +129,7 @@ def write_switch_port_map(
     *,
     k: int,
     port_map: Sequence[Mapping[str, Any]],
+    stp_enabled: bool = False,
 ) -> None:
     """Atomically publish the physical Mininet port inventory for OS-Ken."""
     links = sorted({str(row["link"]) for row in port_map})
@@ -136,6 +137,7 @@ def write_switch_port_map(
         "schema_version": 1,
         "topology_k": int(k),
         "source": "mininet_net_links",
+        "stp_enabled": bool(stp_enabled),
         "physical_inter_switch_link_count": len(links),
         "links": links,
         "port_map": list(port_map),

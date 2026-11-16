@@ -52,8 +52,125 @@ PROFILES = (
 DEFAULT_BASELINE_SECONDS = 10
 DEFAULT_PROFILE_SECONDS = 20
 DEFAULT_COOLDOWN_SECONDS = 10
+DEFAULT_UDP_PAYLOAD_BYTES = 1448
 SERVER_STARTUP_SECONDS = 1.0
 PROCESS_TIMEOUT_GRACE_SECONDS = 12.0
+
+_IPERF3_MT_SHIM_C = r"""
+#define _GNU_SOURCE
+#include <stddef.h>
+#include <stdint.h>
+#include <unistd.h>
+#include <pthread.h>
+#include <sys/select.h>
+#include <dlfcn.h>
+
+extern int iperf_send_mt(void *sp);
+extern int iperf_recv_mt(void *sp);
+extern void *iperf_client_worker_run(void *s);
+extern void *iperf_server_worker_run(void *s);
+
+static volatile int active_server_worker_fd = -1;
+static void * volatile active_server_worker_sp = NULL;
+
+static void cleanup_server_worker(void *arg) {
+    (void)arg;
+    active_server_worker_fd = -1;
+    active_server_worker_sp = NULL;
+}
+
+int select(int nfds, fd_set *readfds, fd_set *writefds, fd_set *exceptfds, struct timeval *timeout) {
+    static int (*real_select)(int, fd_set *, fd_set *, fd_set *, struct timeval *) = NULL;
+    if (!real_select) real_select = dlsym(RTLD_NEXT, "select");
+
+    int wfd = active_server_worker_fd;
+    char *sp = (char *)active_server_worker_sp;
+    if (wfd >= 0 && sp != NULL && readfds && FD_ISSET(wfd, readfds)) {
+        char *test = *(char **)sp;
+        signed char state = *(volatile signed char *)(test + 0x40);
+        if (state == 2) {
+            int count = 0;
+            for (int fd = 0; fd < nfds && fd < 64; fd++) {
+                if (FD_ISSET(fd, readfds)) count++;
+            }
+            if (count > 1) {
+                FD_CLR(wfd, readfds);
+            }
+        }
+    }
+    if (timeout && timeout->tv_sec == 0 && timeout->tv_usec == 0) {
+        timeout->tv_usec = 1000;
+    }
+    return real_select(nfds, readfds, writefds, exceptfds, timeout);
+}
+
+static void *patched_client_worker_run(void *s) {
+    char *sp = (char *)s;
+    char *test = *(char **)sp;
+    pthread_setcanceltype(PTHREAD_CANCEL_ASYNCHRONOUS, NULL);
+    pthread_setcancelstate(PTHREAD_CANCEL_ENABLE, NULL);
+    while (!(*(volatile int *)(test + 0x298)) && !(*(volatile int *)(sp + 0x10))) {
+        if (*(volatile int *)(sp + 0x24)) {
+            if (iperf_send_mt(sp) < 0)
+                break;
+            if (!(*(volatile int *)(sp + 0x40))) {
+                usleep(50);
+            }
+        } else {
+            if (iperf_recv_mt(sp) < 0)
+                break;
+        }
+    }
+    return NULL;
+}
+
+static void *patched_server_worker_run(void *s) {
+    char *sp = (char *)s;
+    void *ret = NULL;
+    active_server_worker_sp = sp;
+    active_server_worker_fd = *(volatile int *)(sp + 0x1c);
+    pthread_cleanup_push(cleanup_server_worker, NULL);
+    ret = iperf_server_worker_run(s);
+    pthread_cleanup_pop(1);
+    return ret;
+}
+
+int pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg) {
+    static int (*real_pthread_create)(pthread_t *, const pthread_attr_t *, void *(*)(void *), void *) = NULL;
+    if (!real_pthread_create) real_pthread_create = dlsym(RTLD_NEXT, "pthread_create");
+    void *cli_target = dlsym(RTLD_DEFAULT, "iperf_client_worker_run");
+    void *srv_target = dlsym(RTLD_DEFAULT, "iperf_server_worker_run");
+    if (cli_target && (void *)start_routine == cli_target) {
+        start_routine = patched_client_worker_run;
+    } else if (srv_target && (void *)start_routine == srv_target) {
+        start_routine = patched_server_worker_run;
+    }
+    return real_pthread_create(thread, attr, start_routine, arg);
+}
+"""
+
+
+def _iperf_env() -> Dict[str, str]:
+    """Build environment with the iperf 3.16 multi-threading CPU-spin fix if gcc is present."""
+    env = dict(os.environ)
+    c_path = Path("/tmp/sdn_iperf3_mt_fix.c")
+    so_path = Path("/tmp/sdn_iperf3_mt_fix.so")
+    try:
+        if not so_path.exists():
+            c_path.write_text(_IPERF3_MT_SHIM_C, encoding="utf-8")
+            subprocess.run(
+                ["gcc", "-O2", "-shared", "-fPIC", str(c_path), "-o", str(so_path), "-ldl", "-lpthread"],
+                check=True,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+            _make_user_readable(c_path)
+            _make_user_readable(so_path)
+        if so_path.exists():
+            env["LD_PRELOAD"] = str(so_path)
+    except Exception:
+        pass
+    return env
 
 
 def _utc_now() -> str:
@@ -268,6 +385,7 @@ def _run_load_profile(
         cmd = [
             "iperf3", "-c", dst_ip,
             "-u", "-b", f"{target_mbps}M",
+            "-l", str(DEFAULT_UDP_PAYLOAD_BYTES),
             "-t", str(duration_seconds), "-i", "1",
             "-p", str(port), "-J",
         ]
@@ -279,6 +397,7 @@ def _run_load_profile(
     start_epoch = time.time()
     start_mono = time.monotonic()
     jobs = []
+    iperf_env = _iperf_env()
 
     # All configured clients start concurrently, making each profile a repeatable
     # aggregate offered-load level instead of sequential tests.
@@ -290,6 +409,7 @@ def _run_load_profile(
                     flow["cmd"],
                     stdout=log_handle,
                     stderr=subprocess.STDOUT,
+                    env=iperf_env,
                 )
             finally:
                 log_handle.close()
@@ -440,6 +560,7 @@ def run_demo(
             flush=True,
         )
 
+        iperf_env = _iperf_env()
         for src, dst in FLOW_LAYOUT:
             log_path = run_dir / f"iperf_server_{dst}.log"
             handle = log_path.open("w", encoding="utf-8")
@@ -448,6 +569,7 @@ def run_demo(
                 ["iperf3", "-s", "-p", str(ports[dst])],
                 stdout=handle,
                 stderr=subprocess.STDOUT,
+                env=iperf_env,
             )
             servers.append({"process": proc, "destination": dst, "log": log_path})
         for handle in server_handles:

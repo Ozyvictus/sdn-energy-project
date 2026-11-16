@@ -1,0 +1,63 @@
+-----------------------------------------------------------
+Server listening on 54807 (test #1)
+-----------------------------------------------------------
+Accepted connection from 10.0.0.15, port 38760
+[  7] local 10.0.0.3 port 54807 connected to 10.0.0.15 port 33088
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  7]   0.00-1.00   sec  1.19 MBytes  9.99 Mbits/sec  0.100 ms  0/864 (0%)  
+[  7]   1.00-2.00   sec  1.19 MBytes  10.0 Mbits/sec  0.137 ms  0/863 (0%)  
+[  7]   2.00-3.00   sec  1.19 MBytes  10.0 Mbits/sec  0.270 ms  0/863 (0%)  
+[  7]   3.00-4.00   sec  1.19 MBytes  10.0 Mbits/sec  0.245 ms  0/863 (0%)  
+[  7]   4.00-5.00   sec  1.19 MBytes  10.0 Mbits/sec  0.115 ms  0/864 (0%)  
+[  7]   5.00-6.00   sec  1.19 MBytes  10.0 Mbits/sec  0.216 ms  0/865 (0%)  
+[  7]   6.00-7.01   sec  1.19 MBytes  9.89 Mbits/sec  1.150 ms  0/862 (0%)  
+[  7]   7.01-8.00   sec  1.19 MBytes  10.1 Mbits/sec  0.206 ms  0/863 (0%)  
+[  7]   8.00-9.00   sec  1.19 MBytes  9.99 Mbits/sec  0.130 ms  0/863 (0%)  
+[  7]   9.00-10.00  sec  1.19 MBytes  10.0 Mbits/sec  0.175 ms  0/863 (0%)  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  7]   0.00-10.00  sec  11.9 MBytes  10.0 Mbits/sec  0.175 ms  0/8633 (0%)  receiver
+-----------------------------------------------------------
+Server listening on 54807 (test #2)
+-----------------------------------------------------------
+Accepted connection from 10.0.0.15, port 37008
+[  7] local 10.0.0.3 port 54807 connected to 10.0.0.15 port 50615
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  7]   0.00-1.00   sec  2.96 MBytes  24.8 Mbits/sec  0.740 ms  0/2144 (0%)  
+[  7]   1.00-2.00   sec  3.00 MBytes  25.2 Mbits/sec  0.219 ms  0/2173 (0%)  
+[  7]   2.00-3.00   sec  2.98 MBytes  25.0 Mbits/sec  0.187 ms  0/2157 (0%)  
+[  7]   3.00-4.00   sec  2.98 MBytes  25.0 Mbits/sec  0.177 ms  0/2158 (0%)  
+[  7]   4.00-5.00   sec  2.97 MBytes  24.9 Mbits/sec  1.032 ms  0/2154 (0%)  
+[  7]   5.00-6.00   sec  2.99 MBytes  25.1 Mbits/sec  0.538 ms  0/2162 (0%)  
+[  7]   6.00-7.00   sec  2.98 MBytes  25.0 Mbits/sec  0.173 ms  0/2158 (0%)  
+[  7]   7.00-8.00   sec  2.99 MBytes  25.0 Mbits/sec  0.127 ms  0/2162 (0%)  
+[  7]   8.00-9.00   sec  2.98 MBytes  25.0 Mbits/sec  0.292 ms  0/2155 (0%)  
+[  7]   9.00-10.00  sec  2.98 MBytes  25.0 Mbits/sec  0.212 ms  0/2158 (0%)  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[SUM]  0.0-10.0 sec  25 datagrams received out-of-order
+[  7]   0.00-10.00  sec  29.8 MBytes  25.0 Mbits/sec  0.212 ms  0/21581 (0%)  receiver
+-----------------------------------------------------------
+Server listening on 54807 (test #3)
+-----------------------------------------------------------
+Accepted connection from 10.0.0.15, port 35004
+[  7] local 10.0.0.3 port 54807 connected to 10.0.0.15 port 41732
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  7]   0.00-1.00   sec  7.12 MBytes  59.7 Mbits/sec  0.244 ms  0/5159 (0%)  
+[  7]   1.00-2.00   sec  7.13 MBytes  59.7 Mbits/sec  0.374 ms  0/5162 (0%)  
+[  7]   2.00-3.00   sec  7.18 MBytes  60.3 Mbits/sec  0.339 ms  0/5202 (0%)  
+[  7]   3.00-4.00   sec  7.13 MBytes  59.7 Mbits/sec  0.306 ms  0/5161 (0%)  
+[  7]   4.00-5.00   sec  7.18 MBytes  60.4 Mbits/sec  0.310 ms  0/5202 (0%)  
+[  7]   5.00-6.00   sec  7.16 MBytes  60.0 Mbits/sec  0.323 ms  0/5188 (0%)  
+[  7]   6.00-7.00   sec  7.14 MBytes  60.1 Mbits/sec  0.369 ms  0/5173 (0%)  
+[  7]   7.00-8.00   sec  6.60 MBytes  55.4 Mbits/sec  0.153 ms  9/4791 (0.19%)  
+[  7]   8.00-9.00   sec  7.70 MBytes  64.5 Mbits/sec  0.230 ms  0/5576 (0%)  
+[  7]   9.00-10.00  sec  7.15 MBytes  60.0 Mbits/sec  0.272 ms  0/5176 (0%)  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[SUM]  0.0-10.0 sec  356 datagrams received out-of-order
+[  7]   0.00-10.00  sec  71.5 MBytes  60.0 Mbits/sec  0.272 ms  9/51790 (0.017%)  receiver
+iperf3: interrupt - the server has terminated
+-----------------------------------------------------------
+Server listening on 54807 (test #4)
+-----------------------------------------------------------
