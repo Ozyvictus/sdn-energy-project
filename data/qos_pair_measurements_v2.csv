@@ -1,0 +1,2689 @@
+session_id,cycle,timestamp_utc,src_host,dst_host,src_ip,dst_ip,latency_ms,jitter_ms,jitter_metric,ping_count,packet_loss_percent,reachable,packets_sent,packets_received,measurement_valid,ping_output,throughput_mbps,throughput_test_status
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h1,h10,10.0.0.1,10.0.0.10,223.839,316.29,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.10 (10.0.0.10) 56(84) bytes of data.
+64 bytes from 10.0.0.10: icmp_seq=1 ttl=64 time=671 ms
+64 bytes from 10.0.0.10: icmp_seq=2 ttl=64 time=0.326 ms
+64 bytes from 10.0.0.10: icmp_seq=3 ttl=64 time=0.051 ms
+
+--- 10.0.0.10 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2143ms
+rtt min/avg/max/mdev = 0.051/223.839/671.141/316.290 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h1,h11,10.0.0.1,10.0.0.11,245.657,347.147,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.11 (10.0.0.11) 56(84) bytes of data.
+64 bytes from 10.0.0.11: icmp_seq=1 ttl=64 time=737 ms
+64 bytes from 10.0.0.11: icmp_seq=2 ttl=64 time=0.293 ms
+64 bytes from 10.0.0.11: icmp_seq=3 ttl=64 time=0.081 ms
+
+--- 10.0.0.11 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2155ms
+rtt min/avg/max/mdev = 0.081/245.657/736.597/347.147 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h1,h12,10.0.0.1,10.0.0.12,241.52,341.5,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.12 (10.0.0.12) 56(84) bytes of data.
+64 bytes from 10.0.0.12: icmp_seq=1 ttl=64 time=724 ms
+64 bytes from 10.0.0.12: icmp_seq=2 ttl=64 time=0.038 ms
+64 bytes from 10.0.0.12: icmp_seq=3 ttl=64 time=0.048 ms
+
+--- 10.0.0.12 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2145ms
+rtt min/avg/max/mdev = 0.038/241.520/724.474/341.500 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h1,h13,10.0.0.1,10.0.0.13,228.838,323.422,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.13 (10.0.0.13) 56(84) bytes of data.
+64 bytes from 10.0.0.13: icmp_seq=1 ttl=64 time=686 ms
+64 bytes from 10.0.0.13: icmp_seq=2 ttl=64 time=0.048 ms
+64 bytes from 10.0.0.13: icmp_seq=3 ttl=64 time=0.240 ms
+
+--- 10.0.0.13 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2093ms
+rtt min/avg/max/mdev = 0.048/228.838/686.226/323.422 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h1,h14,10.0.0.1,10.0.0.14,246.463,347.88,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.14 (10.0.0.14) 56(84) bytes of data.
+64 bytes from 10.0.0.14: icmp_seq=1 ttl=64 time=738 ms
+64 bytes from 10.0.0.14: icmp_seq=2 ttl=64 time=0.852 ms
+64 bytes from 10.0.0.14: icmp_seq=3 ttl=64 time=0.098 ms
+
+--- 10.0.0.14 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2133ms
+rtt min/avg/max/mdev = 0.098/246.463/738.441/347.880 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h1,h15,10.0.0.1,10.0.0.15,224.139,316.772,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=672 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=0.257 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.038 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2093ms
+rtt min/avg/max/mdev = 0.038/224.139/672.123/316.772 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h1,h16,10.0.0.1,10.0.0.16,235.996,333.7,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=708 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.035 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.034 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2125ms
+rtt min/avg/max/mdev = 0.034/235.996/707.920/333.700 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h1,h2,10.0.0.1,10.0.0.2,136.922,193.449,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=411 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.236 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.029 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2131ms
+rtt min/avg/max/mdev = 0.029/136.922/410.501/193.449 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h1,h3,10.0.0.1,10.0.0.3,218.049,308.301,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=654 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.039 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.056 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2128ms
+rtt min/avg/max/mdev = 0.039/218.049/654.054/308.301 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h1,h4,10.0.0.1,10.0.0.4,213.317,301.62,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=640 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.044 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.035 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2114ms
+rtt min/avg/max/mdev = 0.035/213.317/639.874/301.620 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h1,h5,10.0.0.1,10.0.0.5,239.72,338.578,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=719 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.564 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.054 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2112ms
+rtt min/avg/max/mdev = 0.054/239.720/718.543/338.578 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h1,h6,10.0.0.1,10.0.0.6,238.26,336.874,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=715 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.052 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.056 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2120ms
+rtt min/avg/max/mdev = 0.052/238.260/714.672/336.874 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h1,h7,10.0.0.1,10.0.0.7,231.031,326.412,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=693 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.366 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.080 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2038ms
+rtt min/avg/max/mdev = 0.080/231.031/692.649/326.412 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h1,h8,10.0.0.1,10.0.0.8,236.256,334.043,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=709 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.050 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.054 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2118ms
+rtt min/avg/max/mdev = 0.050/236.256/708.665/334.043 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h1,h9,10.0.0.1,10.0.0.9,230.975,325.87,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=692 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.803 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.297 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2085ms
+rtt min/avg/max/mdev = 0.297/230.975/691.826/325.870 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h10,h11,10.0.0.10,10.0.0.11,199.419,281.951,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.11 (10.0.0.11) 56(84) bytes of data.
+64 bytes from 10.0.0.11: icmp_seq=1 ttl=64 time=598 ms
+64 bytes from 10.0.0.11: icmp_seq=2 ttl=64 time=0.051 ms
+64 bytes from 10.0.0.11: icmp_seq=3 ttl=64 time=0.048 ms
+
+--- 10.0.0.11 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2006ms
+rtt min/avg/max/mdev = 0.048/199.419/598.159/281.951 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h10,h12,10.0.0.10,10.0.0.12,204.985,289.792,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.12 (10.0.0.12) 56(84) bytes of data.
+64 bytes from 10.0.0.12: icmp_seq=1 ttl=64 time=615 ms
+64 bytes from 10.0.0.12: icmp_seq=2 ttl=64 time=0.066 ms
+64 bytes from 10.0.0.12: icmp_seq=3 ttl=64 time=0.076 ms
+
+--- 10.0.0.12 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2023ms
+rtt min/avg/max/mdev = 0.066/204.985/614.813/289.792 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h10,h13,10.0.0.10,10.0.0.13,216.289,305.321,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.13 (10.0.0.13) 56(84) bytes of data.
+64 bytes from 10.0.0.13: icmp_seq=1 ttl=64 time=648 ms
+64 bytes from 10.0.0.13: icmp_seq=2 ttl=64 time=0.723 ms
+64 bytes from 10.0.0.13: icmp_seq=3 ttl=64 time=0.065 ms
+
+--- 10.0.0.13 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2041ms
+rtt min/avg/max/mdev = 0.065/216.289/648.079/305.321 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h10,h14,10.0.0.10,10.0.0.14,211.459,298.977,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.14 (10.0.0.14) 56(84) bytes of data.
+64 bytes from 10.0.0.14: icmp_seq=1 ttl=64 time=634 ms
+64 bytes from 10.0.0.14: icmp_seq=2 ttl=64 time=0.055 ms
+64 bytes from 10.0.0.14: icmp_seq=3 ttl=64 time=0.047 ms
+
+--- 10.0.0.14 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2040ms
+rtt min/avg/max/mdev = 0.047/211.459/634.277/298.977 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h10,h15,10.0.0.10,10.0.0.15,210.59,297.513,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=631 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=0.387 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.046 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2043ms
+rtt min/avg/max/mdev = 0.046/210.590/631.338/297.513 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h10,h16,10.0.0.10,10.0.0.16,208.35,294.31,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=625 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.445 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.039 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2035ms
+rtt min/avg/max/mdev = 0.039/208.350/624.568/294.310 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h10,h2,10.0.0.10,10.0.0.2,209.94,296.813,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=630 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.062 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.061 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2036ms
+rtt min/avg/max/mdev = 0.061/209.940/629.699/296.813 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h10,h3,10.0.0.10,10.0.0.3,209.21,295.792,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=628 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.072 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.036 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2048ms
+rtt min/avg/max/mdev = 0.036/209.210/627.524/295.792 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,88,2026-11-10T22:25:10.441343+00:00,h10,h4,10.0.0.10,10.0.0.4,205.246,290.111,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=616 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.155 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.057 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2036ms
+rtt min/avg/max/mdev = 0.057/205.246/615.526/290.111 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h10,h5,10.0.0.10,10.0.0.5,224.235,316.993,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=673 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.055 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.118 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2011ms
+rtt min/avg/max/mdev = 0.055/224.235/672.532/316.993 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h10,h6,10.0.0.10,10.0.0.6,220.907,312.314,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=663 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.080 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.056 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2068ms
+rtt min/avg/max/mdev = 0.056/220.907/662.587/312.314 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h10,h7,10.0.0.10,10.0.0.7,223.855,316.261,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=671 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.091 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.359 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2018ms
+rtt min/avg/max/mdev = 0.091/223.855/671.117/316.261 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h10,h8,10.0.0.10,10.0.0.8,221.41,312.834,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=664 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.040 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.367 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2011ms
+rtt min/avg/max/mdev = 0.040/221.410/663.825/312.834 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h10,h9,10.0.0.10,10.0.0.9,149.327,211.126,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=448 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.046 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.031 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2055ms
+rtt min/avg/max/mdev = 0.031/149.327/447.906/211.126 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h11,h12,10.0.0.11,10.0.0.12,144.888,204.833,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.12 (10.0.0.12) 56(84) bytes of data.
+64 bytes from 10.0.0.12: icmp_seq=1 ttl=64 time=435 ms
+64 bytes from 10.0.0.12: icmp_seq=2 ttl=64 time=0.071 ms
+64 bytes from 10.0.0.12: icmp_seq=3 ttl=64 time=0.028 ms
+
+--- 10.0.0.12 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2062ms
+rtt min/avg/max/mdev = 0.028/144.888/434.566/204.833 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h11,h13,10.0.0.11,10.0.0.13,211.007,298.337,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.13 (10.0.0.13) 56(84) bytes of data.
+64 bytes from 10.0.0.13: icmp_seq=1 ttl=64 time=633 ms
+64 bytes from 10.0.0.13: icmp_seq=2 ttl=64 time=0.052 ms
+64 bytes from 10.0.0.13: icmp_seq=3 ttl=64 time=0.050 ms
+
+--- 10.0.0.13 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2050ms
+rtt min/avg/max/mdev = 0.050/211.007/632.921/298.337 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h11,h14,10.0.0.11,10.0.0.14,212.34,300.117,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.14 (10.0.0.14) 56(84) bytes of data.
+64 bytes from 10.0.0.14: icmp_seq=1 ttl=64 time=637 ms
+64 bytes from 10.0.0.14: icmp_seq=2 ttl=64 time=0.192 ms
+64 bytes from 10.0.0.14: icmp_seq=3 ttl=64 time=0.058 ms
+
+--- 10.0.0.14 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2058ms
+rtt min/avg/max/mdev = 0.058/212.340/636.770/300.117 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h11,h15,10.0.0.11,10.0.0.15,212.699,300.113,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=637 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=0.915 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.060 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2058ms
+rtt min/avg/max/mdev = 0.060/212.699/637.124/300.113 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h11,h16,10.0.0.11,10.0.0.16,217.756,307.853,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=653 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.071 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.071 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2007ms
+rtt min/avg/max/mdev = 0.071/217.756/653.126/307.853 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h11,h2,10.0.0.11,10.0.0.2,206.322,291.557,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=619 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.076 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.243 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2060ms
+rtt min/avg/max/mdev = 0.076/206.322/618.647/291.557 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h11,h3,10.0.0.11,10.0.0.3,209.346,295.514,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=627 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.043 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.728 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2064ms
+rtt min/avg/max/mdev = 0.043/209.346/627.267/295.514 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h11,h4,10.0.0.11,10.0.0.4,205.921,290.972,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=617 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.263 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.082 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2054ms
+rtt min/avg/max/mdev = 0.082/205.921/617.419/290.972 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h11,h5,10.0.0.11,10.0.0.5,202.597,286.448,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=608 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.058 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.037 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2019ms
+rtt min/avg/max/mdev = 0.037/202.597/607.697/286.448 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h11,h6,10.0.0.11,10.0.0.6,212.504,300.19,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=637 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.284 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.191 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2049ms
+rtt min/avg/max/mdev = 0.191/212.504/637.038/300.190 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h11,h7,10.0.0.11,10.0.0.7,200.446,283.309,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=601 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.183 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.049 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2028ms
+rtt min/avg/max/mdev = 0.049/200.446/601.107/283.309 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h11,h8,10.0.0.11,10.0.0.8,199.053,281.094,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=597 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.065 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.514 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2022ms
+rtt min/avg/max/mdev = 0.065/199.053/596.581/281.094 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h11,h9,10.0.0.11,10.0.0.9,184.672,261.089,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=554 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.068 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.039 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2025ms
+rtt min/avg/max/mdev = 0.039/184.672/553.909/261.089 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h12,h13,10.0.0.12,10.0.0.13,202.853,286.782,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.13 (10.0.0.13) 56(84) bytes of data.
+64 bytes from 10.0.0.13: icmp_seq=1 ttl=64 time=608 ms
+64 bytes from 10.0.0.13: icmp_seq=2 ttl=64 time=0.084 ms
+64 bytes from 10.0.0.13: icmp_seq=3 ttl=64 time=0.051 ms
+
+--- 10.0.0.13 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2030ms
+rtt min/avg/max/mdev = 0.051/202.853/608.424/286.782 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h12,h14,10.0.0.12,10.0.0.14,203.401,287.541,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.14 (10.0.0.14) 56(84) bytes of data.
+64 bytes from 10.0.0.14: icmp_seq=1 ttl=64 time=610 ms
+64 bytes from 10.0.0.14: icmp_seq=2 ttl=64 time=0.101 ms
+64 bytes from 10.0.0.14: icmp_seq=3 ttl=64 time=0.056 ms
+
+--- 10.0.0.14 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2030ms
+rtt min/avg/max/mdev = 0.056/203.401/610.046/287.541 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h12,h15,10.0.0.12,10.0.0.15,200.916,284.049,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=603 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=0.048 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.078 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2020ms
+rtt min/avg/max/mdev = 0.048/200.916/602.624/284.049 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h12,h16,10.0.0.12,10.0.0.16,200.892,284.037,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=603 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.058 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.037 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2023ms
+rtt min/avg/max/mdev = 0.037/200.892/602.581/284.037 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h12,h2,10.0.0.12,10.0.0.2,194.17,274.409,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=582 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.062 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.205 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2021ms
+rtt min/avg/max/mdev = 0.062/194.170/582.243/274.409 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,90,2026-11-10T22:25:20.174020+00:00,h12,h3,10.0.0.12,10.0.0.3,194.951,275.588,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=585 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.053 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.109 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2019ms
+rtt min/avg/max/mdev = 0.053/194.951/584.693/275.588 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h12,h4,10.0.0.12,10.0.0.4,279.784,394.971,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=838 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.930 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.064 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2109ms
+rtt min/avg/max/mdev = 0.064/279.784/838.358/394.971 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h12,h5,10.0.0.12,10.0.0.5,290.375,409.733,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=870 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.674 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.626 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2117ms
+rtt min/avg/max/mdev = 0.626/290.375/869.826/409.733 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h12,h6,10.0.0.12,10.0.0.6,288.17,407.433,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=864 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.057 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.086 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2102ms
+rtt min/avg/max/mdev = 0.057/288.170/864.368/407.433 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h12,h7,10.0.0.12,10.0.0.7,286.255,404.731,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=859 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.058 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.075 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2040ms
+rtt min/avg/max/mdev = 0.058/286.255/858.632/404.731 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h12,h8,10.0.0.12,10.0.0.8,286.68,404.763,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=859 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.069 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.870 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2105ms
+rtt min/avg/max/mdev = 0.069/286.680/859.102/404.763 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h12,h9,10.0.0.12,10.0.0.9,252.852,357.506,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=758 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.050 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.064 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2032ms
+rtt min/avg/max/mdev = 0.050/252.852/758.443/357.506 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h13,h14,10.0.0.13,10.0.0.14,163.807,231.406,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.14 (10.0.0.14) 56(84) bytes of data.
+64 bytes from 10.0.0.14: icmp_seq=1 ttl=64 time=491 ms
+64 bytes from 10.0.0.14: icmp_seq=2 ttl=64 time=0.325 ms
+64 bytes from 10.0.0.14: icmp_seq=3 ttl=64 time=0.032 ms
+
+--- 10.0.0.14 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2035ms
+rtt min/avg/max/mdev = 0.032/163.807/491.065/231.406 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h13,h15,10.0.0.13,10.0.0.15,268.2,379.235,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=805 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=0.056 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.025 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2068ms
+rtt min/avg/max/mdev = 0.025/268.200/804.521/379.235 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h13,h16,10.0.0.13,10.0.0.16,269.361,380.818,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=808 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.048 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.117 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2026ms
+rtt min/avg/max/mdev = 0.048/269.361/807.920/380.818 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h13,h2,10.0.0.13,10.0.0.2,276.926,391.541,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=831 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.070 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.060 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2086ms
+rtt min/avg/max/mdev = 0.060/276.926/830.650/391.541 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h13,h3,10.0.0.13,10.0.0.3,279.409,394.864,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=838 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.058 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.339 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2074ms
+rtt min/avg/max/mdev = 0.058/279.409/837.832/394.864 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h13,h4,10.0.0.13,10.0.0.4,281.025,397.361,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=843 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.043 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.053 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2063ms
+rtt min/avg/max/mdev = 0.043/281.025/842.980/397.361 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h13,h5,10.0.0.13,10.0.0.5,282.445,399.185,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=847 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.064 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.293 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2080ms
+rtt min/avg/max/mdev = 0.064/282.445/846.978/399.185 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h13,h6,10.0.0.13,10.0.0.6,278.631,393.956,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=836 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.062 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.062 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2050ms
+rtt min/avg/max/mdev = 0.062/278.631/835.769/393.956 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h13,h7,10.0.0.13,10.0.0.7,282.753,399.603,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=848 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.191 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.190 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2059ms
+rtt min/avg/max/mdev = 0.190/282.753/847.878/399.603 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h13,h8,10.0.0.13,10.0.0.8,279.908,395.517,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=839 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.058 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.412 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2080ms
+rtt min/avg/max/mdev = 0.058/279.908/839.255/395.517 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h13,h9,10.0.0.13,10.0.0.9,270.932,382.978,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=813 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.089 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.161 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2049ms
+rtt min/avg/max/mdev = 0.089/270.932/812.546/382.978 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h14,h15,10.0.0.14,10.0.0.15,264.274,373.669,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=793 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=0.050 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.050 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2055ms
+rtt min/avg/max/mdev = 0.050/264.274/792.723/373.669 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h14,h16,10.0.0.14,10.0.0.16,262.138,370.372,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=786 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.451 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.040 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2047ms
+rtt min/avg/max/mdev = 0.040/262.138/785.925/370.372 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h14,h2,10.0.0.14,10.0.0.2,271.432,383.654,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=814 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.237 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.058 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2043ms
+rtt min/avg/max/mdev = 0.058/271.432/814.002/383.654 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h14,h3,10.0.0.14,10.0.0.3,272.498,385.265,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=817 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.057 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.092 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2032ms
+rtt min/avg/max/mdev = 0.057/272.498/817.347/385.265 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h14,h4,10.0.0.14,10.0.0.4,275.891,389.805,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=827 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.473 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.041 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2048ms
+rtt min/avg/max/mdev = 0.041/275.891/827.160/389.805 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h14,h5,10.0.0.14,10.0.0.5,274.895,388.673,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=825 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.051 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.072 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2039ms
+rtt min/avg/max/mdev = 0.051/274.895/824.563/388.673 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,92,2026-11-10T22:25:30.203724+00:00,h14,h6,10.0.0.14,10.0.0.6,272.737,385.646,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=818 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.042 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.045 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2031ms
+rtt min/avg/max/mdev = 0.042/272.737/818.124/385.646 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h14,h7,10.0.0.14,10.0.0.7,170.399,240.562,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=511 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.400 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.193 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2040ms
+rtt min/avg/max/mdev = 0.193/170.399/510.606/240.562 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h14,h8,10.0.0.14,10.0.0.8,167.545,236.802,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=502 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.098 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.102 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2028ms
+rtt min/avg/max/mdev = 0.098/167.545/502.435/236.802 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h14,h9,10.0.0.14,10.0.0.9,158.126,223.3,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=474 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.072 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.387 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2004ms
+rtt min/avg/max/mdev = 0.072/158.126/473.921/223.300 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h15,h16,10.0.0.15,10.0.0.16,83.345,117.822,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=250 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.031 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.033 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2062ms
+rtt min/avg/max/mdev = 0.031/83.345/249.972/117.822 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h15,h2,10.0.0.15,10.0.0.2,156.808,221.682,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=470 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.065 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.045 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2066ms
+rtt min/avg/max/mdev = 0.045/156.808/470.314/221.682 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h15,h3,10.0.0.15,10.0.0.3,160.282,226.533,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=481 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.053 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.146 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2064ms
+rtt min/avg/max/mdev = 0.053/160.282/480.649/226.533 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h15,h4,10.0.0.15,10.0.0.4,148.791,210.336,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=446 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.061 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.061 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2030ms
+rtt min/avg/max/mdev = 0.061/148.791/446.252/210.336 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h15,h5,10.0.0.15,10.0.0.5,154.867,218.913,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=464 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.081 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.062 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2034ms
+rtt min/avg/max/mdev = 0.062/154.867/464.458/218.913 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h15,h6,10.0.0.15,10.0.0.6,152.615,215.692,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=458 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.045 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.150 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2027ms
+rtt min/avg/max/mdev = 0.045/152.615/457.650/215.692 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h15,h7,10.0.0.15,10.0.0.7,154.369,218.228,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=463 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.067 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.049 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2034ms
+rtt min/avg/max/mdev = 0.049/154.369/462.991/218.228 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h15,h8,10.0.0.15,10.0.0.8,152.495,215.574,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=457 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.055 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.067 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2029ms
+rtt min/avg/max/mdev = 0.055/152.495/457.363/215.574 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h15,h9,10.0.0.15,10.0.0.9,143.216,202.443,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=430 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.059 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.075 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2024ms
+rtt min/avg/max/mdev = 0.059/143.216/429.514/202.443 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h16,h2,10.0.0.16,10.0.0.2,138.536,195.794,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=415 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.056 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.122 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2009ms
+rtt min/avg/max/mdev = 0.056/138.536/415.432/195.794 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h16,h3,10.0.0.16,10.0.0.3,143.832,203.323,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=431 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.071 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.051 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2017ms
+rtt min/avg/max/mdev = 0.051/143.832/431.375/203.323 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h16,h4,10.0.0.16,10.0.0.4,143.022,202.105,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=429 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.160 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.064 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2013ms
+rtt min/avg/max/mdev = 0.064/143.022/428.843/202.105 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h16,h5,10.0.0.16,10.0.0.5,143.055,202.238,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=429 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.050 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.052 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2063ms
+rtt min/avg/max/mdev = 0.050/143.055/429.064/202.238 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h16,h6,10.0.0.16,10.0.0.6,142.411,201.324,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=427 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.050 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.058 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2062ms
+rtt min/avg/max/mdev = 0.050/142.411/427.127/201.324 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h16,h7,10.0.0.16,10.0.0.7,144.065,203.663,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=432 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.056 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.051 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+rtt min/avg/max/mdev = 0.051/144.065/432.088/203.663 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h16,h8,10.0.0.16,10.0.0.8,143.957,203.501,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=432 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.053 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.067 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2067ms
+rtt min/avg/max/mdev = 0.053/143.957/431.751/203.501 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h16,h9,10.0.0.16,10.0.0.9,133.044,188.042,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=399 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.053 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.104 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2054ms
+rtt min/avg/max/mdev = 0.053/133.044/398.977/188.042 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h2,h3,10.0.0.2,10.0.0.3,130.268,184.072,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=391 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.052 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.166 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2061ms
+rtt min/avg/max/mdev = 0.052/130.268/390.586/184.072 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h2,h4,10.0.0.2,10.0.0.4,128.258,181.327,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=385 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.037 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.044 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2054ms
+rtt min/avg/max/mdev = 0.037/128.258/384.695/181.327 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h2,h5,10.0.0.2,10.0.0.5,139.272,196.871,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=418 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.059 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.067 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2056ms
+rtt min/avg/max/mdev = 0.059/139.272/417.690/196.871 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,94,2026-11-10T22:25:40.577931+00:00,h2,h6,10.0.0.2,10.0.0.6,136.918,193.541,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=411 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.059 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.069 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2049ms
+rtt min/avg/max/mdev = 0.059/136.918/410.627/193.541 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h2,h7,10.0.0.2,10.0.0.7,153.595,204.086,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=442 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.051 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=18.7 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2059ms
+rtt min/avg/max/mdev = 0.051/153.595/442.016/204.086 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h2,h8,10.0.0.2,10.0.0.8,140.414,196.935,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=419 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.150 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=2.17 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2050ms
+rtt min/avg/max/mdev = 0.150/140.414/418.921/196.935 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h2,h9,10.0.0.2,10.0.0.9,477.239,338.143,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=816 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=600 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=15.6 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2613ms
+rtt min/avg/max/mdev = 15.621/477.239/816.180/338.143 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h3,h4,10.0.0.3,10.0.0.4,193.153,272.786,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=579 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.032 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.496 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2539ms
+rtt min/avg/max/mdev = 0.032/193.153/578.932/272.786 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h3,h5,10.0.0.3,10.0.0.5,308.658,431.627,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=919 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=5.50 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=1.41 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2503ms
+rtt min/avg/max/mdev = 1.408/308.658/919.068/431.627 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h3,h6,10.0.0.3,10.0.0.6,311.371,440.163,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=934 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.050 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.207 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2531ms
+rtt min/avg/max/mdev = 0.050/311.371/933.856/440.163 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h3,h7,10.0.0.3,10.0.0.7,548.053,744.751,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=1601 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=35.1 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=7.86 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2603ms
+rtt min/avg/max/mdev = 7.856/548.053/1601.174/744.751 ms, pipe 2",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h3,h8,10.0.0.3,10.0.0.8,346.762,479.255,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=1024 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=15.8 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.043 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2571ms
+rtt min/avg/max/mdev = 0.043/346.762/1024.472/479.255 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h3,h9,10.0.0.3,10.0.0.9,553.526,722.802,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=1576 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=50.6 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=34.3 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2531ms
+rtt min/avg/max/mdev = 34.274/553.526/1575.679/722.802 ms, pipe 2",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h4,h5,10.0.0.4,10.0.0.5,300.533,423.991,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=900 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.726 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.726 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2460ms
+rtt min/avg/max/mdev = 0.726/300.533/900.148/423.991 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h4,h6,10.0.0.4,10.0.0.6,326.346,461.049,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=978 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.029 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.642 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2587ms
+rtt min/avg/max/mdev = 0.029/326.346/978.368/461.049 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h4,h7,10.0.0.4,10.0.0.7,482.407,672.929,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=1434 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=1.95 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=11.2 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2437ms
+rtt min/avg/max/mdev = 1.946/482.407/1434.058/672.929 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h4,h8,10.0.0.4,10.0.0.8,297.575,420.633,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=892 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.239 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.047 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2494ms
+rtt min/avg/max/mdev = 0.047/297.575/892.441/420.633 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h4,h9,10.0.0.4,10.0.0.9,514.265,708.857,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=1517 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=14.5 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=11.5 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2540ms
+rtt min/avg/max/mdev = 11.513/514.265/1516.739/708.857 ms, pipe 2",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h5,h6,10.0.0.5,10.0.0.6,180.798,255.648,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=542 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.027 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.028 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2476ms
+rtt min/avg/max/mdev = 0.027/180.798/542.339/255.648 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h5,h7,10.0.0.5,10.0.0.7,508.65,665.094,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=1449 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=36.7 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=40.0 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2422ms
+rtt min/avg/max/mdev = 36.676/508.650/1449.234/665.094 ms, pipe 2",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h5,h8,10.0.0.5,10.0.0.8,287.502,405.393,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=861 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.035 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=1.66 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2483ms
+rtt min/avg/max/mdev = 0.035/287.502/860.815/405.393 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h5,h9,10.0.0.5,10.0.0.9,513.483,705.962,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=1512 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=15.6 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=13.0 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2535ms
+rtt min/avg/max/mdev = 12.973/513.483/1511.864/705.962 ms, pipe 2",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h6,h7,10.0.0.6,10.0.0.7,486.354,673.433,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=1439 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=6.29 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=14.0 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2438ms
+rtt min/avg/max/mdev = 6.294/486.354/1438.722/673.433 ms, pipe 2",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h6,h8,10.0.0.6,10.0.0.8,136.663,193.211,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=410 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.036 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.047 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2004ms
+rtt min/avg/max/mdev = 0.036/136.663/409.906/193.211 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h6,h9,10.0.0.6,10.0.0.9,652.329,457.137,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=1026 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=8.66 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=922 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2020ms
+rtt min/avg/max/mdev = 8.663/652.329/1026.437/457.137 ms, pipe 2",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h7,h8,10.0.0.7,10.0.0.8,189.877,235.087,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=522 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=35.5 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=12.0 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2439ms
+rtt min/avg/max/mdev = 12.038/189.877/522.064/235.087 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h7,h9,10.0.0.7,10.0.0.9,399.667,485.391,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=1085 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=83.9 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=29.7 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2007ms
+rtt min/avg/max/mdev = 29.660/399.667/1085.399/485.391 ms, pipe 2",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,96,2026-11-10T22:25:53.915913+00:00,h8,h9,10.0.0.8,10.0.0.9,546.871,685.946,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=1515 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=109 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=16.6 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2441ms
+rtt min/avg/max/mdev = 16.593/546.871/1515.492/685.946 ms, pipe 2",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h1,h10,10.0.0.1,10.0.0.10,6.834,9.582,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.10 (10.0.0.10) 56(84) bytes of data.
+64 bytes from 10.0.0.10: icmp_seq=1 ttl=64 time=20.4 ms
+64 bytes from 10.0.0.10: icmp_seq=2 ttl=64 time=0.073 ms
+64 bytes from 10.0.0.10: icmp_seq=3 ttl=64 time=0.044 ms
+
+--- 10.0.0.10 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2869ms
+rtt min/avg/max/mdev = 0.044/6.834/20.385/9.582 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h1,h11,10.0.0.1,10.0.0.11,4.398,4.212,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.11 (10.0.0.11) 56(84) bytes of data.
+64 bytes from 10.0.0.11: icmp_seq=1 ttl=64 time=10.4 ms
+64 bytes from 10.0.0.11: icmp_seq=2 ttl=64 time=1.47 ms
+64 bytes from 10.0.0.11: icmp_seq=3 ttl=64 time=1.37 ms
+
+--- 10.0.0.11 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2879ms
+rtt min/avg/max/mdev = 1.367/4.398/10.356/4.212 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h1,h12,10.0.0.1,10.0.0.12,7.906,9.982,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.12 (10.0.0.12) 56(84) bytes of data.
+64 bytes from 10.0.0.12: icmp_seq=1 ttl=64 time=22.0 ms
+64 bytes from 10.0.0.12: icmp_seq=2 ttl=64 time=0.798 ms
+64 bytes from 10.0.0.12: icmp_seq=3 ttl=64 time=0.897 ms
+
+--- 10.0.0.12 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2854ms
+rtt min/avg/max/mdev = 0.798/7.906/22.023/9.982 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h1,h13,10.0.0.1,10.0.0.13,8.23,11.464,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.13 (10.0.0.13) 56(84) bytes of data.
+64 bytes from 10.0.0.13: icmp_seq=1 ttl=64 time=24.4 ms
+64 bytes from 10.0.0.13: icmp_seq=2 ttl=64 time=0.201 ms
+64 bytes from 10.0.0.13: icmp_seq=3 ttl=64 time=0.046 ms
+
+--- 10.0.0.13 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2859ms
+rtt min/avg/max/mdev = 0.046/8.230/24.444/11.464 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h1,h14,10.0.0.1,10.0.0.14,15.42,21.65,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.14 (10.0.0.14) 56(84) bytes of data.
+64 bytes from 10.0.0.14: icmp_seq=1 ttl=64 time=0.182 ms
+64 bytes from 10.0.0.14: icmp_seq=2 ttl=64 time=0.041 ms
+64 bytes from 10.0.0.14: icmp_seq=3 ttl=64 time=46.0 ms
+
+--- 10.0.0.14 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2731ms
+rtt min/avg/max/mdev = 0.041/15.420/46.038/21.650 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h1,h15,10.0.0.1,10.0.0.15,14.194,11.252,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=28.2 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=13.8 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.625 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2811ms
+rtt min/avg/max/mdev = 0.625/14.194/28.178/11.252 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h1,h16,10.0.0.1,10.0.0.16,16.651,22.154,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=1.91 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.075 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=48.0 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2735ms
+rtt min/avg/max/mdev = 0.075/16.651/47.964/22.154 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h1,h2,10.0.0.1,10.0.0.2,6.72,9.396,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=20.0 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.013 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.138 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2821ms
+rtt min/avg/max/mdev = 0.013/6.720/20.009/9.396 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h1,h3,10.0.0.1,10.0.0.3,2.328,2.192,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.766 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=5.43 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.791 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2813ms
+rtt min/avg/max/mdev = 0.766/2.328/5.429/2.192 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h1,h4,10.0.0.1,10.0.0.4,20.682,19.883,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=14.4 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.070 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=47.6 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2768ms
+rtt min/avg/max/mdev = 0.070/20.682/47.552/19.883 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h1,h5,10.0.0.1,10.0.0.5,0.1,0.045,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.098 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.046 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.157 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2826ms
+rtt min/avg/max/mdev = 0.046/0.100/0.157/0.045 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h1,h6,10.0.0.1,10.0.0.6,3.078,3.312,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=7.76 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.954 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.525 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2828ms
+rtt min/avg/max/mdev = 0.525/3.078/7.757/3.312 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h1,h7,10.0.0.1,10.0.0.7,9.796,11.618,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=26.1 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=3.08 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.172 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2810ms
+rtt min/avg/max/mdev = 0.172/9.796/26.142/11.618 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h1,h8,10.0.0.1,10.0.0.8,0.087,0.057,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.168 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.044 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.049 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2836ms
+rtt min/avg/max/mdev = 0.044/0.087/0.168/0.057 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h1,h9,10.0.0.1,10.0.0.9,16.833,22.544,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=1.65 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.151 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=48.7 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2821ms
+rtt min/avg/max/mdev = 0.151/16.833/48.705/22.544 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h10,h11,10.0.0.10,10.0.0.11,1.426,0.969,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.11 (10.0.0.11) 56(84) bytes of data.
+64 bytes from 10.0.0.11: icmp_seq=1 ttl=64 time=2.53 ms
+64 bytes from 10.0.0.11: icmp_seq=2 ttl=64 time=0.168 ms
+64 bytes from 10.0.0.11: icmp_seq=3 ttl=64 time=1.58 ms
+
+--- 10.0.0.11 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2805ms
+rtt min/avg/max/mdev = 0.168/1.426/2.527/0.969 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h10,h12,10.0.0.10,10.0.0.12,0.085,0.072,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.12 (10.0.0.12) 56(84) bytes of data.
+64 bytes from 10.0.0.12: icmp_seq=1 ttl=64 time=0.188 ms
+64 bytes from 10.0.0.12: icmp_seq=2 ttl=64 time=0.033 ms
+64 bytes from 10.0.0.12: icmp_seq=3 ttl=64 time=0.036 ms
+
+--- 10.0.0.12 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2758ms
+rtt min/avg/max/mdev = 0.033/0.085/0.188/0.072 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h10,h13,10.0.0.10,10.0.0.13,0.103,0.075,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.13 (10.0.0.13) 56(84) bytes of data.
+64 bytes from 10.0.0.13: icmp_seq=1 ttl=64 time=0.210 ms
+64 bytes from 10.0.0.13: icmp_seq=2 ttl=64 time=0.047 ms
+64 bytes from 10.0.0.13: icmp_seq=3 ttl=64 time=0.052 ms
+
+--- 10.0.0.13 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2821ms
+rtt min/avg/max/mdev = 0.047/0.103/0.210/0.075 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h10,h14,10.0.0.10,10.0.0.14,0.097,0.078,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.14 (10.0.0.14) 56(84) bytes of data.
+64 bytes from 10.0.0.14: icmp_seq=1 ttl=64 time=0.209 ms
+64 bytes from 10.0.0.14: icmp_seq=2 ttl=64 time=0.038 ms
+64 bytes from 10.0.0.14: icmp_seq=3 ttl=64 time=0.046 ms
+
+--- 10.0.0.14 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2816ms
+rtt min/avg/max/mdev = 0.038/0.097/0.209/0.078 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h10,h15,10.0.0.10,10.0.0.15,8.295,11.041,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=0.212 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=23.9 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.768 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2806ms
+rtt min/avg/max/mdev = 0.212/8.295/23.907/11.041 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h10,h16,10.0.0.10,10.0.0.16,1.025,1.395,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=3.00 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.031 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.046 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2822ms
+rtt min/avg/max/mdev = 0.031/1.025/2.999/1.395 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h10,h2,10.0.0.10,10.0.0.2,0.073,0.035,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.123 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.048 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.049 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2704ms
+rtt min/avg/max/mdev = 0.048/0.073/0.123/0.035 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h10,h3,10.0.0.10,10.0.0.3,2.663,3.287,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.640 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.051 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=7.30 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2570ms
+rtt min/avg/max/mdev = 0.051/2.663/7.300/3.287 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,98,2026-11-10T22:26:02.006989+00:00,h10,h4,10.0.0.10,10.0.0.4,0.12,0.056,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.165 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.041 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.154 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2755ms
+rtt min/avg/max/mdev = 0.041/0.120/0.165/0.056 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h10,h5,10.0.0.10,10.0.0.5,0.645,0.444,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.356 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.306 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=1.27 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3726ms
+rtt min/avg/max/mdev = 0.306/0.645/1.273/0.444 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h10,h6,10.0.0.10,10.0.0.6,0.373,0.164,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.208 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.598 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.315 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3792ms
+rtt min/avg/max/mdev = 0.208/0.373/0.598/0.164 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h10,h7,10.0.0.10,10.0.0.7,8.789,9.037,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=5.08 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=21.2 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.052 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3803ms
+rtt min/avg/max/mdev = 0.052/8.789/21.237/9.037 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h10,h8,10.0.0.10,10.0.0.8,1.788,2.22,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.164 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.274 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=4.93 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3682ms
+rtt min/avg/max/mdev = 0.164/1.788/4.928/2.220 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h10,h9,10.0.0.10,10.0.0.9,7.607,5.397,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=13.4 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=8.97 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.421 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3778ms
+rtt min/avg/max/mdev = 0.421/7.607/13.430/5.397 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h11,h12,10.0.0.11,10.0.0.12,1.197,0.87,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.12 (10.0.0.12) 56(84) bytes of data.
+64 bytes from 10.0.0.12: icmp_seq=1 ttl=64 time=2.12 ms
+64 bytes from 10.0.0.12: icmp_seq=2 ttl=64 time=1.45 ms
+64 bytes from 10.0.0.12: icmp_seq=3 ttl=64 time=0.028 ms
+
+--- 10.0.0.12 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3757ms
+rtt min/avg/max/mdev = 0.028/1.197/2.116/0.870 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h11,h13,10.0.0.11,10.0.0.13,0.259,0.096,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.13 (10.0.0.13) 56(84) bytes of data.
+64 bytes from 10.0.0.13: icmp_seq=1 ttl=64 time=0.133 ms
+64 bytes from 10.0.0.13: icmp_seq=2 ttl=64 time=0.368 ms
+64 bytes from 10.0.0.13: icmp_seq=3 ttl=64 time=0.276 ms
+
+--- 10.0.0.13 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3744ms
+rtt min/avg/max/mdev = 0.133/0.259/0.368/0.096 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h11,h14,10.0.0.11,10.0.0.14,2.017,0.979,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.14 (10.0.0.14) 56(84) bytes of data.
+64 bytes from 10.0.0.14: icmp_seq=1 ttl=64 time=0.657 ms
+64 bytes from 10.0.0.14: icmp_seq=2 ttl=64 time=2.92 ms
+64 bytes from 10.0.0.14: icmp_seq=3 ttl=64 time=2.47 ms
+
+--- 10.0.0.14 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3749ms
+rtt min/avg/max/mdev = 0.657/2.017/2.924/0.979 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h11,h15,10.0.0.11,10.0.0.15,4.8,6.291,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=0.375 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=13.7 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.327 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3724ms
+rtt min/avg/max/mdev = 0.327/4.800/13.698/6.291 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h11,h16,10.0.0.11,10.0.0.16,0.204,0.12,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=0.344 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.221 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.049 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3711ms
+rtt min/avg/max/mdev = 0.049/0.204/0.344/0.120 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h11,h2,10.0.0.11,10.0.0.2,0.759,0.649,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=1.66 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.459 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.157 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3731ms
+rtt min/avg/max/mdev = 0.157/0.759/1.661/0.649 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h11,h3,10.0.0.11,10.0.0.3,0.427,0.366,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.106 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.237 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.940 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3725ms
+rtt min/avg/max/mdev = 0.106/0.427/0.940/0.366 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h11,h4,10.0.0.11,10.0.0.4,1.057,0.768,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.939 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.182 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=2.05 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3756ms
+rtt min/avg/max/mdev = 0.182/1.057/2.052/0.768 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h11,h5,10.0.0.11,10.0.0.5,1.556,1.408,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.186 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=3.49 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.991 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3695ms
+rtt min/avg/max/mdev = 0.186/1.556/3.493/1.408 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h11,h6,10.0.0.11,10.0.0.6,0.371,0.4,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.141 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.038 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.934 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3724ms
+rtt min/avg/max/mdev = 0.038/0.371/0.934/0.400 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h11,h7,10.0.0.11,10.0.0.7,0.337,0.246,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.043 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.324 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.646 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3682ms
+rtt min/avg/max/mdev = 0.043/0.337/0.646/0.246 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h11,h8,10.0.0.11,10.0.0.8,0.518,0.53,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.138 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.149 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=1.27 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3705ms
+rtt min/avg/max/mdev = 0.138/0.518/1.269/0.530 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h11,h9,10.0.0.11,10.0.0.9,0.198,0.089,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=0.122 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.148 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.324 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3725ms
+rtt min/avg/max/mdev = 0.122/0.198/0.324/0.089 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h12,h13,10.0.0.12,10.0.0.13,1.501,1.971,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.13 (10.0.0.13) 56(84) bytes of data.
+64 bytes from 10.0.0.13: icmp_seq=1 ttl=64 time=4.29 ms
+64 bytes from 10.0.0.13: icmp_seq=2 ttl=64 time=0.170 ms
+64 bytes from 10.0.0.13: icmp_seq=3 ttl=64 time=0.045 ms
+
+--- 10.0.0.13 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3694ms
+rtt min/avg/max/mdev = 0.045/1.501/4.288/1.971 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h12,h14,10.0.0.12,10.0.0.14,0.258,0.194,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.14 (10.0.0.14) 56(84) bytes of data.
+64 bytes from 10.0.0.14: icmp_seq=1 ttl=64 time=0.213 ms
+64 bytes from 10.0.0.14: icmp_seq=2 ttl=64 time=0.046 ms
+64 bytes from 10.0.0.14: icmp_seq=3 ttl=64 time=0.515 ms
+
+--- 10.0.0.14 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3715ms
+rtt min/avg/max/mdev = 0.046/0.258/0.515/0.194 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h12,h15,10.0.0.12,10.0.0.15,0.965,1.078,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=0.371 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=0.045 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=2.48 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3725ms
+rtt min/avg/max/mdev = 0.045/0.965/2.479/1.078 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h12,h16,10.0.0.12,10.0.0.16,0.734,0.495,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=1.13 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.035 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=1.04 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3694ms
+rtt min/avg/max/mdev = 0.035/0.734/1.127/0.495 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h12,h2,10.0.0.12,10.0.0.2,0.492,0.299,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.178 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.404 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.896 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3728ms
+rtt min/avg/max/mdev = 0.178/0.492/0.896/0.299 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,100,2026-11-10T22:26:12.989929+00:00,h12,h3,10.0.0.12,10.0.0.3,0.298,0.252,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.190 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.058 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.648 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 3728ms
+rtt min/avg/max/mdev = 0.058/0.298/0.648/0.252 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h12,h4,10.0.0.12,10.0.0.4,4.131,5.53,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.383 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=12.0 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.060 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2858ms
+rtt min/avg/max/mdev = 0.060/4.131/11.950/5.530 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h12,h5,10.0.0.12,10.0.0.5,5.146,4.942,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.120 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=11.9 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=3.45 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2816ms
+rtt min/avg/max/mdev = 0.120/5.146/11.867/4.942 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h12,h6,10.0.0.12,10.0.0.6,0.139,0.068,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.196 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.179 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.044 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2864ms
+rtt min/avg/max/mdev = 0.044/0.139/0.196/0.068 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h12,h7,10.0.0.12,10.0.0.7,9.123,9.068,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=1.44 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=21.9 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=4.07 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2838ms
+rtt min/avg/max/mdev = 1.443/9.123/21.858/9.068 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h12,h8,10.0.0.12,10.0.0.8,0.449,0.36,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.922 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.048 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.378 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2878ms
+rtt min/avg/max/mdev = 0.048/0.449/0.922/0.360 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h12,h9,10.0.0.12,10.0.0.9,8.231,11.344,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=0.253 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=24.3 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.166 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2777ms
+rtt min/avg/max/mdev = 0.166/8.231/24.274/11.344 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h13,h14,10.0.0.13,10.0.0.14,1.024,0.242,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.14 (10.0.0.14) 56(84) bytes of data.
+64 bytes from 10.0.0.14: icmp_seq=1 ttl=64 time=0.691 ms
+64 bytes from 10.0.0.14: icmp_seq=2 ttl=64 time=1.26 ms
+64 bytes from 10.0.0.14: icmp_seq=3 ttl=64 time=1.12 ms
+
+--- 10.0.0.14 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2822ms
+rtt min/avg/max/mdev = 0.691/1.024/1.263/0.242 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h13,h15,10.0.0.13,10.0.0.15,20.123,14.428,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=27.0 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=33.3 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.044 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2817ms
+rtt min/avg/max/mdev = 0.044/20.123/33.308/14.428 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h13,h16,10.0.0.13,10.0.0.16,0.291,0.311,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=0.101 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.731 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.043 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2782ms
+rtt min/avg/max/mdev = 0.043/0.291/0.731/0.311 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h13,h2,10.0.0.13,10.0.0.2,0.385,0.356,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.883 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.205 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.067 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2827ms
+rtt min/avg/max/mdev = 0.067/0.385/0.883/0.356 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h13,h3,10.0.0.13,10.0.0.3,1.693,2.093,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.107 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=4.65 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.323 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2783ms
+rtt min/avg/max/mdev = 0.107/1.693/4.651/2.093 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h13,h4,10.0.0.13,10.0.0.4,0.271,0.121,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.197 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.175 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.442 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2833ms
+rtt min/avg/max/mdev = 0.175/0.271/0.442/0.121 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h13,h5,10.0.0.13,10.0.0.5,0.169,0.09,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.209 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.044 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.254 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2816ms
+rtt min/avg/max/mdev = 0.044/0.169/0.254/0.090 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h13,h6,10.0.0.13,10.0.0.6,4.279,5.727,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.276 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=12.4 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.183 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2793ms
+rtt min/avg/max/mdev = 0.183/4.279/12.379/5.727 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h13,h7,10.0.0.13,10.0.0.7,18.101,10.106,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=25.3 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=25.2 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=3.81 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2760ms
+rtt min/avg/max/mdev = 3.809/18.101/25.300/10.106 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h13,h8,10.0.0.13,10.0.0.8,0.722,0.655,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.480 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=1.62 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.068 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2752ms
+rtt min/avg/max/mdev = 0.068/0.722/1.618/0.655 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h13,h9,10.0.0.13,10.0.0.9,9.395,10.769,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=0.195 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=3.48 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=24.5 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2754ms
+rtt min/avg/max/mdev = 0.195/9.395/24.506/10.769 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h14,h15,10.0.0.14,10.0.0.15,9.557,13.42,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=0.093 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=28.5 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.043 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2779ms
+rtt min/avg/max/mdev = 0.043/9.557/28.537/13.420 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h14,h16,10.0.0.14,10.0.0.16,0.111,0.079,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=0.224 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.065 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.046 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2798ms
+rtt min/avg/max/mdev = 0.046/0.111/0.224/0.079 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h14,h2,10.0.0.14,10.0.0.2,0.29,0.215,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.572 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.050 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.250 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2802ms
+rtt min/avg/max/mdev = 0.050/0.290/0.572/0.215 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h14,h3,10.0.0.14,10.0.0.3,1.145,0.698,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.904 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.437 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=2.10 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2809ms
+rtt min/avg/max/mdev = 0.437/1.145/2.095/0.698 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h14,h4,10.0.0.14,10.0.0.4,0.28,0.336,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.756 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.052 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.032 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2773ms
+rtt min/avg/max/mdev = 0.032/0.280/0.756/0.336 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h14,h5,10.0.0.14,10.0.0.5,1.077,0.856,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=1.06 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.039 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=2.14 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2790ms
+rtt min/avg/max/mdev = 0.039/1.077/2.136/0.856 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,102,2026-11-10T22:26:22.959472+00:00,h14,h6,10.0.0.14,10.0.0.6,0.723,0.766,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.164 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=1.81 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.198 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2774ms
+rtt min/avg/max/mdev = 0.164/0.723/1.807/0.766 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h14,h7,10.0.0.14,10.0.0.7,4.882,6.398,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.284 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.431 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=13.9 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2795ms
+rtt min/avg/max/mdev = 0.284/4.882/13.931/6.398 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h14,h8,10.0.0.14,10.0.0.8,0.644,0.458,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=1.20 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.074 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.664 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2871ms
+rtt min/avg/max/mdev = 0.074/0.644/1.196/0.458 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h14,h9,10.0.0.14,10.0.0.9,11.864,7.91,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=0.692 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=18.0 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=16.9 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2835ms
+rtt min/avg/max/mdev = 0.692/11.864/17.951/7.910 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h15,h16,10.0.0.15,10.0.0.16,9.209,7.041,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=0.135 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=10.2 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=17.3 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2826ms
+rtt min/avg/max/mdev = 0.135/9.209/17.298/7.041 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h15,h2,10.0.0.15,10.0.0.2,4.267,5.875,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.180 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.047 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=12.6 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2820ms
+rtt min/avg/max/mdev = 0.047/4.267/12.576/5.875 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h15,h3,10.0.0.15,10.0.0.3,6.577,6.884,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.449 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=3.09 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=16.2 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2852ms
+rtt min/avg/max/mdev = 0.449/6.577/16.194/6.884 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h15,h4,10.0.0.15,10.0.0.4,1.263,0.784,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.229 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=1.43 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=2.13 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2837ms
+rtt min/avg/max/mdev = 0.229/1.263/2.129/0.784 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h15,h5,10.0.0.15,10.0.0.5,4.499,3.944,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.323 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=3.39 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=9.79 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2811ms
+rtt min/avg/max/mdev = 0.323/4.499/9.791/3.944 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h15,h6,10.0.0.15,10.0.0.6,4.542,5.657,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.211 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.881 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=12.5 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2807ms
+rtt min/avg/max/mdev = 0.211/4.542/12.534/5.657 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h15,h7,10.0.0.15,10.0.0.7,16.228,14.215,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.828 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=12.7 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=35.1 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2801ms
+rtt min/avg/max/mdev = 0.828/16.228/35.120/14.215 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h15,h8,10.0.0.15,10.0.0.8,10.188,3.955,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=13.4 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=4.62 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=12.5 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2802ms
+rtt min/avg/max/mdev = 4.619/10.188/13.432/3.955 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h15,h9,10.0.0.15,10.0.0.9,15.138,8.792,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=3.62 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=24.9 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=16.9 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2843ms
+rtt min/avg/max/mdev = 3.616/15.138/24.948/8.792 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h16,h2,10.0.0.16,10.0.0.2,1.133,1.106,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=2.65 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.700 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.049 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2838ms
+rtt min/avg/max/mdev = 0.049/1.133/2.652/1.106 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h16,h3,10.0.0.16,10.0.0.3,2.493,2.451,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=1.32 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=5.91 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.257 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2844ms
+rtt min/avg/max/mdev = 0.257/2.493/5.906/2.451 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h16,h4,10.0.0.16,10.0.0.4,0.171,0.092,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.204 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.265 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.046 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2671ms
+rtt min/avg/max/mdev = 0.046/0.171/0.265/0.092 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h16,h5,10.0.0.16,10.0.0.5,3.548,1.202,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=5.13 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=2.22 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=3.29 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2686ms
+rtt min/avg/max/mdev = 2.222/3.548/5.134/1.202 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h16,h6,10.0.0.16,10.0.0.6,0.802,0.52,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.180 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=1.46 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.773 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2692ms
+rtt min/avg/max/mdev = 0.180/0.802/1.455/0.520 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h16,h7,10.0.0.16,10.0.0.7,5.112,5.317,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=2.55 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.273 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=12.5 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2740ms
+rtt min/avg/max/mdev = 0.273/5.112/12.517/5.317 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h16,h8,10.0.0.16,10.0.0.8,20.898,29.344,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.233 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.065 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=62.4 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2663ms
+rtt min/avg/max/mdev = 0.065/20.898/62.398/29.344 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h16,h9,10.0.0.16,10.0.0.9,1.491,1.554,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=0.745 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=3.66 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.074 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2729ms
+rtt min/avg/max/mdev = 0.074/1.491/3.656/1.554 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h2,h3,10.0.0.2,10.0.0.3,4.983,4.875,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=3.02 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=11.7 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.243 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2647ms
+rtt min/avg/max/mdev = 0.243/4.983/11.689/4.875 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h2,h4,10.0.0.2,10.0.0.4,0.342,0.319,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.785 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.198 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.043 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2752ms
+rtt min/avg/max/mdev = 0.043/0.342/0.785/0.319 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h2,h5,10.0.0.2,10.0.0.5,2.67,1.615,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=4.73 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.780 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=2.50 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2697ms
+rtt min/avg/max/mdev = 0.780/2.670/4.727/1.615 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,104,2026-11-10T22:26:33.003658+00:00,h2,h6,10.0.0.2,10.0.0.6,0.135,0.111,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.293 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.065 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.048 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2742ms
+rtt min/avg/max/mdev = 0.048/0.135/0.293/0.111 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h2,h7,10.0.0.2,10.0.0.7,8.264,8.973,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=20.7 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=4.01 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.038 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2840ms
+rtt min/avg/max/mdev = 0.038/8.264/20.746/8.973 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h2,h8,10.0.0.2,10.0.0.8,1.133,1.401,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=3.11 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.252 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.036 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2792ms
+rtt min/avg/max/mdev = 0.036/1.133/3.112/1.401 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h2,h9,10.0.0.2,10.0.0.9,3.843,4.596,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=10.3 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.542 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.645 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2795ms
+rtt min/avg/max/mdev = 0.542/3.843/10.344/4.596 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h3,h4,10.0.0.3,10.0.0.4,4.913,5.923,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=13.3 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.298 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=1.17 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2793ms
+rtt min/avg/max/mdev = 0.298/4.913/13.275/5.923 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h3,h5,10.0.0.3,10.0.0.5,0.9,0.489,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=1.58 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.656 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.461 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2786ms
+rtt min/avg/max/mdev = 0.461/0.900/1.583/0.489 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h3,h6,10.0.0.3,10.0.0.6,0.992,0.733,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.443 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.505 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=2.03 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2808ms
+rtt min/avg/max/mdev = 0.443/0.992/2.029/0.733 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h3,h7,10.0.0.3,10.0.0.7,269.436,361.929,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=27.2 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=781 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.035 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2783ms
+rtt min/avg/max/mdev = 0.035/269.436/781.041/361.929 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h3,h8,10.0.0.3,10.0.0.8,5.472,6.078,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=14.0 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.328 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=2.08 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2787ms
+rtt min/avg/max/mdev = 0.328/5.472/14.009/6.078 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h3,h9,10.0.0.3,10.0.0.9,1.172,1.492,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=0.201 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.034 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=3.28 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2774ms
+rtt min/avg/max/mdev = 0.034/1.172/3.281/1.492 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h4,h5,10.0.0.4,10.0.0.5,0.418,0.167,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.191 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.588 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.475 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2728ms
+rtt min/avg/max/mdev = 0.191/0.418/0.588/0.167 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h4,h6,10.0.0.4,10.0.0.6,2.409,2.252,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=5.44 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=1.73 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.052 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2424ms
+rtt min/avg/max/mdev = 0.052/2.409/5.444/2.252 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h4,h7,10.0.0.4,10.0.0.7,95.406,125.131,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=272 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.382 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=13.6 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2716ms
+rtt min/avg/max/mdev = 0.382/95.406/272.203/125.131 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h4,h8,10.0.0.4,10.0.0.8,0.366,0.243,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.433 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.625 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.040 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2685ms
+rtt min/avg/max/mdev = 0.040/0.366/0.625/0.243 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h4,h9,10.0.0.4,10.0.0.9,103.755,123.171,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=277 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=27.8 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=5.96 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2672ms
+rtt min/avg/max/mdev = 5.959/103.755/277.488/123.171 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h5,h6,10.0.0.5,10.0.0.6,0.098,0.049,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.139 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.127 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.029 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2716ms
+rtt min/avg/max/mdev = 0.029/0.098/0.139/0.049 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h5,h7,10.0.0.5,10.0.0.7,97.367,129.768,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=281 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.588 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=10.7 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2716ms
+rtt min/avg/max/mdev = 0.588/97.367/280.795/129.768 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h5,h8,10.0.0.5,10.0.0.8,0.47,0.206,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.178 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.627 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.606 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2717ms
+rtt min/avg/max/mdev = 0.178/0.470/0.627/0.206 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h5,h9,10.0.0.5,10.0.0.9,97.57,128.035,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=278 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.866 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=13.3 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2682ms
+rtt min/avg/max/mdev = 0.866/97.570/278.497/128.035 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h6,h7,10.0.0.6,10.0.0.7,103.727,124.789,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=279 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=31.9 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.039 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2668ms
+rtt min/avg/max/mdev = 0.039/103.727/279.245/124.789 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h6,h8,10.0.0.6,10.0.0.8,0.121,0.066,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.190 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.141 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.032 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2407ms
+rtt min/avg/max/mdev = 0.032/0.121/0.190/0.066 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h6,h9,10.0.0.6,10.0.0.9,10.215,7.914,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=19.3 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.035 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=11.3 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2421ms
+rtt min/avg/max/mdev = 0.035/10.215/19.335/7.914 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h7,h8,10.0.0.7,10.0.0.8,91.957,130.012,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=276 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.025 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.023 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2700ms
+rtt min/avg/max/mdev = 0.023/91.957/275.823/130.012 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h7,h9,10.0.0.7,10.0.0.9,25.993,12.734,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=15.9 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=44.0 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=18.2 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2408ms
+rtt min/avg/max/mdev = 15.863/25.993/43.954/12.734 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,106,2026-11-10T22:26:43.984064+00:00,h8,h9,10.0.0.8,10.0.0.9,92.085,127.63,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=273 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.668 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=3.01 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2709ms
+rtt min/avg/max/mdev = 0.668/92.085/272.577/127.630 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h1,h10,10.0.0.1,10.0.0.10,0.225,0.112,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.10 (10.0.0.10) 56(84) bytes of data.
+64 bytes from 10.0.0.10: icmp_seq=1 ttl=64 time=0.377 ms
+64 bytes from 10.0.0.10: icmp_seq=2 ttl=64 time=0.109 ms
+64 bytes from 10.0.0.10: icmp_seq=3 ttl=64 time=0.189 ms
+
+--- 10.0.0.10 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2062ms
+rtt min/avg/max/mdev = 0.109/0.225/0.377/0.112 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h1,h11,10.0.0.1,10.0.0.11,0.422,0.26,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.11 (10.0.0.11) 56(84) bytes of data.
+64 bytes from 10.0.0.11: icmp_seq=1 ttl=64 time=0.752 ms
+64 bytes from 10.0.0.11: icmp_seq=2 ttl=64 time=0.115 ms
+64 bytes from 10.0.0.11: icmp_seq=3 ttl=64 time=0.399 ms
+
+--- 10.0.0.11 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2057ms
+rtt min/avg/max/mdev = 0.115/0.422/0.752/0.260 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h1,h12,10.0.0.1,10.0.0.12,0.167,0.098,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.12 (10.0.0.12) 56(84) bytes of data.
+64 bytes from 10.0.0.12: icmp_seq=1 ttl=64 time=0.296 ms
+64 bytes from 10.0.0.12: icmp_seq=2 ttl=64 time=0.057 ms
+64 bytes from 10.0.0.12: icmp_seq=3 ttl=64 time=0.149 ms
+
+--- 10.0.0.12 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2055ms
+rtt min/avg/max/mdev = 0.057/0.167/0.296/0.098 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h1,h13,10.0.0.1,10.0.0.13,0.154,0.128,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.13 (10.0.0.13) 56(84) bytes of data.
+64 bytes from 10.0.0.13: icmp_seq=1 ttl=64 time=0.336 ms
+64 bytes from 10.0.0.13: icmp_seq=2 ttl=64 time=0.067 ms
+64 bytes from 10.0.0.13: icmp_seq=3 ttl=64 time=0.061 ms
+
+--- 10.0.0.13 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2050ms
+rtt min/avg/max/mdev = 0.061/0.154/0.336/0.128 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h1,h14,10.0.0.1,10.0.0.14,0.193,0.172,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.14 (10.0.0.14) 56(84) bytes of data.
+64 bytes from 10.0.0.14: icmp_seq=1 ttl=64 time=0.437 ms
+64 bytes from 10.0.0.14: icmp_seq=2 ttl=64 time=0.088 ms
+64 bytes from 10.0.0.14: icmp_seq=3 ttl=64 time=0.055 ms
+
+--- 10.0.0.14 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2060ms
+rtt min/avg/max/mdev = 0.055/0.193/0.437/0.172 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h1,h15,10.0.0.1,10.0.0.15,0.135,0.099,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=0.275 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=0.055 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.076 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2055ms
+rtt min/avg/max/mdev = 0.055/0.135/0.275/0.099 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h1,h16,10.0.0.1,10.0.0.16,0.294,0.318,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=0.745 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.064 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.075 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2051ms
+rtt min/avg/max/mdev = 0.064/0.294/0.745/0.318 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h1,h2,10.0.0.1,10.0.0.2,0.108,0.103,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.255 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.036 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.033 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2055ms
+rtt min/avg/max/mdev = 0.033/0.108/0.255/0.103 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h1,h3,10.0.0.1,10.0.0.3,0.094,0.066,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.188 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.049 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.046 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2054ms
+rtt min/avg/max/mdev = 0.046/0.094/0.188/0.066 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h1,h4,10.0.0.1,10.0.0.4,0.098,0.072,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.201 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.049 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.044 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2050ms
+rtt min/avg/max/mdev = 0.044/0.098/0.201/0.072 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h1,h5,10.0.0.1,10.0.0.5,0.18,0.074,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.222 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.076 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.243 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2045ms
+rtt min/avg/max/mdev = 0.076/0.180/0.243/0.074 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h1,h6,10.0.0.1,10.0.0.6,0.189,0.071,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.212 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.093 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.264 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2043ms
+rtt min/avg/max/mdev = 0.093/0.189/0.264/0.071 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h1,h7,10.0.0.1,10.0.0.7,0.234,0.121,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.224 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.091 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.387 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2044ms
+rtt min/avg/max/mdev = 0.091/0.234/0.387/0.121 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h1,h8,10.0.0.1,10.0.0.8,0.103,0.064,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.193 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.075 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.042 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2039ms
+rtt min/avg/max/mdev = 0.042/0.103/0.193/0.064 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h1,h9,10.0.0.1,10.0.0.9,0.133,0.09,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=0.260 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.058 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.081 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2062ms
+rtt min/avg/max/mdev = 0.058/0.133/0.260/0.090 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h10,h11,10.0.0.10,10.0.0.11,0.081,0.045,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.11 (10.0.0.11) 56(84) bytes of data.
+64 bytes from 10.0.0.11: icmp_seq=1 ttl=64 time=0.146 ms
+64 bytes from 10.0.0.11: icmp_seq=2 ttl=64 time=0.055 ms
+64 bytes from 10.0.0.11: icmp_seq=3 ttl=64 time=0.044 ms
+
+--- 10.0.0.11 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2034ms
+rtt min/avg/max/mdev = 0.044/0.081/0.146/0.045 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h10,h12,10.0.0.10,10.0.0.12,0.09,0.067,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.12 (10.0.0.12) 56(84) bytes of data.
+64 bytes from 10.0.0.12: icmp_seq=1 ttl=64 time=0.186 ms
+64 bytes from 10.0.0.12: icmp_seq=2 ttl=64 time=0.043 ms
+64 bytes from 10.0.0.12: icmp_seq=3 ttl=64 time=0.042 ms
+
+--- 10.0.0.12 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2039ms
+rtt min/avg/max/mdev = 0.042/0.090/0.186/0.067 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h10,h13,10.0.0.10,10.0.0.13,0.093,0.051,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.13 (10.0.0.13) 56(84) bytes of data.
+64 bytes from 10.0.0.13: icmp_seq=1 ttl=64 time=0.165 ms
+64 bytes from 10.0.0.13: icmp_seq=2 ttl=64 time=0.071 ms
+64 bytes from 10.0.0.13: icmp_seq=3 ttl=64 time=0.044 ms
+
+--- 10.0.0.13 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2032ms
+rtt min/avg/max/mdev = 0.044/0.093/0.165/0.051 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h10,h14,10.0.0.10,10.0.0.14,0.163,0.158,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.14 (10.0.0.14) 56(84) bytes of data.
+64 bytes from 10.0.0.14: icmp_seq=1 ttl=64 time=0.388 ms
+64 bytes from 10.0.0.14: icmp_seq=2 ttl=64 time=0.057 ms
+64 bytes from 10.0.0.14: icmp_seq=3 ttl=64 time=0.046 ms
+
+--- 10.0.0.14 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2037ms
+rtt min/avg/max/mdev = 0.046/0.163/0.388/0.158 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h10,h15,10.0.0.10,10.0.0.15,0.402,0.251,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=0.505 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=0.056 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.647 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2031ms
+rtt min/avg/max/mdev = 0.056/0.402/0.647/0.251 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h10,h16,10.0.0.10,10.0.0.16,0.207,0.114,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=0.238 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.054 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.329 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2062ms
+rtt min/avg/max/mdev = 0.054/0.207/0.329/0.114 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h10,h2,10.0.0.10,10.0.0.2,0.098,0.051,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.170 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.051 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.074 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2033ms
+rtt min/avg/max/mdev = 0.051/0.098/0.170/0.051 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h10,h3,10.0.0.10,10.0.0.3,0.193,0.143,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.392 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.055 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.134 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2067ms
+rtt min/avg/max/mdev = 0.055/0.193/0.392/0.143 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,108,2026-11-10T22:26:53.279878+00:00,h10,h4,10.0.0.10,10.0.0.4,0.331,0.381,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.870 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.045 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.079 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2025ms
+rtt min/avg/max/mdev = 0.045/0.331/0.870/0.381 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h10,h5,10.0.0.10,10.0.0.5,0.304,0.335,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.779 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.084 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.051 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2034ms
+rtt min/avg/max/mdev = 0.051/0.304/0.779/0.335 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h10,h6,10.0.0.10,10.0.0.6,0.294,0.328,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.758 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.048 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.076 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2031ms
+rtt min/avg/max/mdev = 0.048/0.294/0.758/0.328 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h10,h7,10.0.0.10,10.0.0.7,0.133,0.127,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.313 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.043 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.043 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2034ms
+rtt min/avg/max/mdev = 0.043/0.133/0.313/0.127 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h10,h8,10.0.0.10,10.0.0.8,0.142,0.135,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.334 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.047 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.047 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2034ms
+rtt min/avg/max/mdev = 0.047/0.142/0.334/0.135 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h10,h9,10.0.0.10,10.0.0.9,0.067,0.055,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=0.146 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.028 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.027 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2033ms
+rtt min/avg/max/mdev = 0.027/0.067/0.146/0.055 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h11,h12,10.0.0.11,10.0.0.12,0.118,0.12,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.12 (10.0.0.12) 56(84) bytes of data.
+64 bytes from 10.0.0.12: icmp_seq=1 ttl=64 time=0.288 ms
+64 bytes from 10.0.0.12: icmp_seq=2 ttl=64 time=0.040 ms
+64 bytes from 10.0.0.12: icmp_seq=3 ttl=64 time=0.026 ms
+
+--- 10.0.0.12 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2029ms
+rtt min/avg/max/mdev = 0.026/0.118/0.288/0.120 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h11,h13,10.0.0.11,10.0.0.13,0.272,0.24,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.13 (10.0.0.13) 56(84) bytes of data.
+64 bytes from 10.0.0.13: icmp_seq=1 ttl=64 time=0.174 ms
+64 bytes from 10.0.0.13: icmp_seq=2 ttl=64 time=0.040 ms
+64 bytes from 10.0.0.13: icmp_seq=3 ttl=64 time=0.603 ms
+
+--- 10.0.0.13 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2013ms
+rtt min/avg/max/mdev = 0.040/0.272/0.603/0.240 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h11,h14,10.0.0.11,10.0.0.14,0.167,0.169,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.14 (10.0.0.14) 56(84) bytes of data.
+64 bytes from 10.0.0.14: icmp_seq=1 ttl=64 time=0.407 ms
+64 bytes from 10.0.0.14: icmp_seq=2 ttl=64 time=0.049 ms
+64 bytes from 10.0.0.14: icmp_seq=3 ttl=64 time=0.045 ms
+
+--- 10.0.0.14 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2018ms
+rtt min/avg/max/mdev = 0.045/0.167/0.407/0.169 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h11,h15,10.0.0.11,10.0.0.15,0.15,0.138,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=0.346 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=0.062 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.043 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2019ms
+rtt min/avg/max/mdev = 0.043/0.150/0.346/0.138 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h11,h16,10.0.0.11,10.0.0.16,0.15,0.141,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=0.351 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.056 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.045 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2019ms
+rtt min/avg/max/mdev = 0.045/0.150/0.351/0.141 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h11,h2,10.0.0.11,10.0.0.2,0.105,0.079,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.218 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.049 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.049 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2008ms
+rtt min/avg/max/mdev = 0.049/0.105/0.218/0.079 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h11,h3,10.0.0.11,10.0.0.3,0.12,0.061,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.192 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.128 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.041 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2066ms
+rtt min/avg/max/mdev = 0.041/0.120/0.192/0.061 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h11,h4,10.0.0.11,10.0.0.4,0.192,0.147,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.390 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.153 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.035 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2064ms
+rtt min/avg/max/mdev = 0.035/0.192/0.390/0.147 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h11,h5,10.0.0.11,10.0.0.5,0.169,0.106,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.315 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.063 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.129 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2006ms
+rtt min/avg/max/mdev = 0.063/0.169/0.315/0.106 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h11,h6,10.0.0.11,10.0.0.6,0.097,0.051,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.170 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.051 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.072 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2055ms
+rtt min/avg/max/mdev = 0.051/0.097/0.170/0.051 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h11,h7,10.0.0.11,10.0.0.7,0.091,0.044,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.146 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.091 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.037 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2066ms
+rtt min/avg/max/mdev = 0.037/0.091/0.146/0.044 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h11,h8,10.0.0.11,10.0.0.8,0.143,0.118,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.310 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.077 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.043 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2066ms
+rtt min/avg/max/mdev = 0.043/0.143/0.310/0.118 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h11,h9,10.0.0.11,10.0.0.9,0.167,0.091,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=0.168 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.055 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.278 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2056ms
+rtt min/avg/max/mdev = 0.055/0.167/0.278/0.091 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h12,h13,10.0.0.12,10.0.0.13,0.823,0.976,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.13 (10.0.0.13) 56(84) bytes of data.
+64 bytes from 10.0.0.13: icmp_seq=1 ttl=64 time=2.20 ms
+64 bytes from 10.0.0.13: icmp_seq=2 ttl=64 time=0.070 ms
+64 bytes from 10.0.0.13: icmp_seq=3 ttl=64 time=0.198 ms
+
+--- 10.0.0.13 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2059ms
+rtt min/avg/max/mdev = 0.070/0.823/2.202/0.976 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h12,h14,10.0.0.12,10.0.0.14,0.135,0.005,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.14 (10.0.0.14) 56(84) bytes of data.
+64 bytes from 10.0.0.14: icmp_seq=1 ttl=64 time=0.135 ms
+64 bytes from 10.0.0.14: icmp_seq=2 ttl=64 time=0.130 ms
+64 bytes from 10.0.0.14: icmp_seq=3 ttl=64 time=0.142 ms
+
+--- 10.0.0.14 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2055ms
+rtt min/avg/max/mdev = 0.130/0.135/0.142/0.005 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h12,h15,10.0.0.12,10.0.0.15,0.099,0.028,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=0.130 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=0.107 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.061 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2054ms
+rtt min/avg/max/mdev = 0.061/0.099/0.130/0.028 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h12,h16,10.0.0.12,10.0.0.16,0.148,0.117,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=0.315 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.068 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.063 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2060ms
+rtt min/avg/max/mdev = 0.063/0.148/0.315/0.117 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h12,h2,10.0.0.12,10.0.0.2,0.101,0.057,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.182 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.058 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.064 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2054ms
+rtt min/avg/max/mdev = 0.058/0.101/0.182/0.057 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,110,2026-11-10T22:27:03.266606+00:00,h12,h3,10.0.0.12,10.0.0.3,0.085,0.041,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.141 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.073 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.042 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2055ms
+rtt min/avg/max/mdev = 0.042/0.085/0.141/0.041 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h12,h4,10.0.0.12,10.0.0.4,0.084,0.032,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.131 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.059 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.064 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2044ms
+rtt min/avg/max/mdev = 0.059/0.084/0.131/0.032 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h12,h5,10.0.0.12,10.0.0.5,0.38,0.289,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.144 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.788 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.210 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2004ms
+rtt min/avg/max/mdev = 0.144/0.380/0.788/0.289 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h12,h6,10.0.0.12,10.0.0.6,0.076,0.012,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.093 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.067 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.068 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2040ms
+rtt min/avg/max/mdev = 0.067/0.076/0.093/0.012 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h12,h7,10.0.0.12,10.0.0.7,0.216,0.219,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.527 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.068 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.054 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2047ms
+rtt min/avg/max/mdev = 0.054/0.216/0.527/0.219 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h12,h8,10.0.0.12,10.0.0.8,0.484,0.291,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.650 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.729 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.074 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2004ms
+rtt min/avg/max/mdev = 0.074/0.484/0.729/0.291 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h12,h9,10.0.0.12,10.0.0.9,0.294,0.294,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=0.134 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.042 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.707 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2039ms
+rtt min/avg/max/mdev = 0.042/0.294/0.707/0.294 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h13,h14,10.0.0.13,10.0.0.14,0.247,0.255,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.14 (10.0.0.14) 56(84) bytes of data.
+64 bytes from 10.0.0.14: icmp_seq=1 ttl=64 time=0.108 ms
+64 bytes from 10.0.0.14: icmp_seq=2 ttl=64 time=0.029 ms
+64 bytes from 10.0.0.14: icmp_seq=3 ttl=64 time=0.606 ms
+
+--- 10.0.0.14 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2028ms
+rtt min/avg/max/mdev = 0.029/0.247/0.606/0.255 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h13,h15,10.0.0.13,10.0.0.15,0.295,0.342,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=0.780 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=0.063 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.044 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2039ms
+rtt min/avg/max/mdev = 0.044/0.295/0.780/0.342 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h13,h16,10.0.0.13,10.0.0.16,0.3,0.351,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=0.797 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.042 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.061 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2031ms
+rtt min/avg/max/mdev = 0.042/0.300/0.797/0.351 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h13,h2,10.0.0.13,10.0.0.2,0.141,0.063,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.208 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.056 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.161 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2038ms
+rtt min/avg/max/mdev = 0.056/0.141/0.208/0.063 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h13,h3,10.0.0.13,10.0.0.3,0.197,0.1,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.194 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.077 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.322 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2030ms
+rtt min/avg/max/mdev = 0.077/0.197/0.322/0.100 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h13,h4,10.0.0.13,10.0.0.4,0.108,0.061,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.194 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.075 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.056 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2036ms
+rtt min/avg/max/mdev = 0.056/0.108/0.194/0.061 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h13,h5,10.0.0.13,10.0.0.5,0.1,0.07,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.200 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.049 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.052 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2035ms
+rtt min/avg/max/mdev = 0.049/0.100/0.200/0.070 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h13,h6,10.0.0.13,10.0.0.6,0.635,0.333,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.183 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.977 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.746 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2010ms
+rtt min/avg/max/mdev = 0.183/0.635/0.977/0.333 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h13,h7,10.0.0.13,10.0.0.7,0.12,0.07,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.220 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.082 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.060 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2026ms
+rtt min/avg/max/mdev = 0.060/0.120/0.220/0.070 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h13,h8,10.0.0.13,10.0.0.8,0.098,0.05,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.170 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.065 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.061 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2021ms
+rtt min/avg/max/mdev = 0.061/0.098/0.170/0.050 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h13,h9,10.0.0.13,10.0.0.9,0.22,0.083,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=0.272 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.102 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.286 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2021ms
+rtt min/avg/max/mdev = 0.102/0.220/0.286/0.083 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h14,h15,10.0.0.14,10.0.0.15,0.093,0.05,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.15 (10.0.0.15) 56(84) bytes of data.
+64 bytes from 10.0.0.15: icmp_seq=1 ttl=64 time=0.164 ms
+64 bytes from 10.0.0.15: icmp_seq=2 ttl=64 time=0.067 ms
+64 bytes from 10.0.0.15: icmp_seq=3 ttl=64 time=0.048 ms
+
+--- 10.0.0.15 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2020ms
+rtt min/avg/max/mdev = 0.048/0.093/0.164/0.050 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h14,h16,10.0.0.14,10.0.0.16,0.386,0.417,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=0.119 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.064 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.975 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2013ms
+rtt min/avg/max/mdev = 0.064/0.386/0.975/0.417 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h14,h2,10.0.0.14,10.0.0.2,0.106,0.069,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.204 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.070 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.046 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2016ms
+rtt min/avg/max/mdev = 0.046/0.106/0.204/0.069 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h14,h3,10.0.0.14,10.0.0.3,0.669,0.787,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.174 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.052 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=1.78 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2013ms
+rtt min/avg/max/mdev = 0.052/0.669/1.781/0.787 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h14,h4,10.0.0.14,10.0.0.4,0.116,0.026,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.154 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.098 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.098 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2074ms
+rtt min/avg/max/mdev = 0.098/0.116/0.154/0.026 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h14,h5,10.0.0.14,10.0.0.5,0.527,0.545,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.178 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.107 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=1.30 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2001ms
+rtt min/avg/max/mdev = 0.107/0.527/1.297/0.545 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,112,2026-11-10T22:27:13.310715+00:00,h14,h6,10.0.0.14,10.0.0.6,0.553,0.05,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.613 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.557 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.490 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2005ms
+rtt min/avg/max/mdev = 0.490/0.553/0.613/0.050 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h14,h7,10.0.0.14,10.0.0.7,0.727,0.837,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=1.91 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.211 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.063 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2014ms
+rtt min/avg/max/mdev = 0.063/0.727/1.908/0.837 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h14,h8,10.0.0.14,10.0.0.8,0.695,0.877,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=1.94 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.101 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.049 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2015ms
+rtt min/avg/max/mdev = 0.049/0.695/1.936/0.877 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h14,h9,10.0.0.14,10.0.0.9,0.147,0.142,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=0.348 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.059 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.035 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2075ms
+rtt min/avg/max/mdev = 0.035/0.147/0.348/0.142 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h15,h16,10.0.0.15,10.0.0.16,0.068,0.047,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.16 (10.0.0.16) 56(84) bytes of data.
+64 bytes from 10.0.0.16: icmp_seq=1 ttl=64 time=0.134 ms
+64 bytes from 10.0.0.16: icmp_seq=2 ttl=64 time=0.044 ms
+64 bytes from 10.0.0.16: icmp_seq=3 ttl=64 time=0.026 ms
+
+--- 10.0.0.16 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2076ms
+rtt min/avg/max/mdev = 0.026/0.068/0.134/0.047 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h15,h2,10.0.0.15,10.0.0.2,0.089,0.059,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.171 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.065 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.031 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2072ms
+rtt min/avg/max/mdev = 0.031/0.089/0.171/0.059 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h15,h3,10.0.0.15,10.0.0.3,0.094,0.051,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.167 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.064 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.053 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2005ms
+rtt min/avg/max/mdev = 0.053/0.094/0.167/0.051 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h15,h4,10.0.0.15,10.0.0.4,0.27,0.289,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.680 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.071 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.061 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2006ms
+rtt min/avg/max/mdev = 0.061/0.270/0.680/0.289 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h15,h5,10.0.0.15,10.0.0.5,0.136,0.055,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.211 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.077 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.120 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2078ms
+rtt min/avg/max/mdev = 0.077/0.136/0.211/0.055 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h15,h6,10.0.0.15,10.0.0.6,0.234,0.122,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.336 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.061 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.305 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2076ms
+rtt min/avg/max/mdev = 0.061/0.234/0.336/0.122 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h15,h7,10.0.0.15,10.0.0.7,0.088,0.066,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.183 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.049 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.034 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2079ms
+rtt min/avg/max/mdev = 0.034/0.088/0.183/0.066 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h15,h8,10.0.0.15,10.0.0.8,0.21,0.138,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.204 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.045 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.383 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2074ms
+rtt min/avg/max/mdev = 0.045/0.210/0.383/0.138 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h15,h9,10.0.0.15,10.0.0.9,0.104,0.063,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=0.190 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.084 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.039 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2075ms
+rtt min/avg/max/mdev = 0.039/0.104/0.190/0.063 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h16,h2,10.0.0.16,10.0.0.2,0.134,0.104,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.279 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.088 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.035 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2065ms
+rtt min/avg/max/mdev = 0.035/0.134/0.279/0.104 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h16,h3,10.0.0.16,10.0.0.3,0.229,0.187,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.152 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.048 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.488 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2054ms
+rtt min/avg/max/mdev = 0.048/0.229/0.488/0.187 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h16,h4,10.0.0.16,10.0.0.4,0.084,0.044,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.147 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.051 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.055 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2061ms
+rtt min/avg/max/mdev = 0.051/0.084/0.147/0.044 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h16,h5,10.0.0.16,10.0.0.5,0.098,0.069,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.194 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.069 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.031 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2067ms
+rtt min/avg/max/mdev = 0.031/0.098/0.194/0.069 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h16,h6,10.0.0.16,10.0.0.6,0.105,0.093,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.237 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.046 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.034 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2063ms
+rtt min/avg/max/mdev = 0.034/0.105/0.237/0.093 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h16,h7,10.0.0.16,10.0.0.7,0.285,0.207,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.
+64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.240 ms
+64 bytes from 10.0.0.7: icmp_seq=2 ttl=64 time=0.058 ms
+64 bytes from 10.0.0.7: icmp_seq=3 ttl=64 time=0.559 ms
+
+--- 10.0.0.7 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2057ms
+rtt min/avg/max/mdev = 0.058/0.285/0.559/0.207 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h16,h8,10.0.0.16,10.0.0.8,0.079,0.039,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.
+64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.135 ms
+64 bytes from 10.0.0.8: icmp_seq=2 ttl=64 time=0.048 ms
+64 bytes from 10.0.0.8: icmp_seq=3 ttl=64 time=0.055 ms
+
+--- 10.0.0.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2050ms
+rtt min/avg/max/mdev = 0.048/0.079/0.135/0.039 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h16,h9,10.0.0.16,10.0.0.9,0.159,0.155,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.9 (10.0.0.9) 56(84) bytes of data.
+64 bytes from 10.0.0.9: icmp_seq=1 ttl=64 time=0.379 ms
+64 bytes from 10.0.0.9: icmp_seq=2 ttl=64 time=0.055 ms
+64 bytes from 10.0.0.9: icmp_seq=3 ttl=64 time=0.045 ms
+
+--- 10.0.0.9 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2056ms
+rtt min/avg/max/mdev = 0.045/0.159/0.379/0.155 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h2,h3,10.0.0.2,10.0.0.3,0.093,0.05,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.148 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.107 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.026 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2053ms
+rtt min/avg/max/mdev = 0.026/0.093/0.148/0.050 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h2,h4,10.0.0.2,10.0.0.4,0.2,0.123,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.
+64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.198 ms
+64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.051 ms
+64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.353 ms
+
+--- 10.0.0.4 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2052ms
+rtt min/avg/max/mdev = 0.051/0.200/0.353/0.123 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h2,h5,10.0.0.2,10.0.0.5,0.287,0.209,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.
+64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.228 ms
+64 bytes from 10.0.0.5: icmp_seq=2 ttl=64 time=0.065 ms
+64 bytes from 10.0.0.5: icmp_seq=3 ttl=64 time=0.569 ms
+
+--- 10.0.0.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2047ms
+rtt min/avg/max/mdev = 0.065/0.287/0.569/0.209 ms",,slot_budget_exceeded
+9de4aca5a1fa4e0db5c8b247af944d54,114,2026-11-10T22:27:23.315352+00:00,h2,h6,10.0.0.2,10.0.0.6,0.271,0.162,linux_ping_rtt_mdev,3,0.0,True,3,3,True,"PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.
+64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.496 ms
+64 bytes from 10.0.0.6: icmp_seq=2 ttl=64 time=0.199 ms
+64 bytes from 10.0.0.6: icmp_seq=3 ttl=64 time=0.118 ms
+
+--- 10.0.0.6 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2048ms
+rtt min/avg/max/mdev = 0.118/0.271/0.496/0.162 ms",,slot_budget_exceeded

@@ -1,0 +1,6 @@
+run_id,phase,start_utc,end_utc,start_epoch,end_epoch,elapsed_seconds,intended_duration_seconds,controller_snapshot_path,note
+20261116_021142_e8cce29c,baseline,2026-11-15T20:41:43Z,2026-11-15T20:41:49Z,1794775303.659,1794775309.660,6.001,6,/tmp/sdn_energy_cycle.json,No demo workload; controller/QoS monitoring traffic may still occur.
+20261116_021142_e8cce29c,low,2026-11-15T20:41:49Z,2026-11-15T20:42:01Z,1794775309.661,1794775321.726,12.065,12,/tmp/sdn_energy_cycle.json,4 concurrent UDP flows at 10 Mbps target per flow.
+20261116_021142_e8cce29c,medium,2026-11-15T20:42:01Z,2026-11-15T20:42:13Z,1794775321.726,1794775333.784,12.057,12,/tmp/sdn_energy_cycle.json,4 concurrent UDP flows at 25 Mbps target per flow.
+20261116_021142_e8cce29c,high,2026-11-15T20:42:13Z,2026-11-15T20:42:25Z,1794775333.784,1794775345.875,12.091,12,/tmp/sdn_energy_cycle.json,4 concurrent UDP flows at 60 Mbps target per flow.
+20261116_021142_e8cce29c,cooldown,2026-11-15T20:42:25Z,2026-11-15T20:42:37Z,1794775345.875,1794775357.876,12.001,12,/tmp/sdn_energy_cycle.json,No demo workload; controller/QoS monitoring traffic may still occur.
